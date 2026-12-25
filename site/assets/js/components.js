@@ -416,7 +416,7 @@
         e.preventDefault();
         try { input.focus({ preventScroll: true }); } catch (err) { input.focus(); }
         if (input.scrollIntoView && window.scrollY < (layout ? layout.offsetTop - headerHeight() - 40 : 0)) {
-          // 让侧栏进入视口，避免在首页英雄区聚焦到屏幕外的输入框
+          // 让侧栏进入视口，避免在首页顶部聚焦到屏幕外的输入框
           var r = input.getBoundingClientRect();
           if (r.top < headerHeight() || r.top > window.innerHeight - 40) {
             var target = sidebar || input;

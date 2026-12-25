@@ -1,4 +1,4 @@
-# ---- Local QA / tooling caches (never part of the library) ----
+# ---- Local tooling / caches (never part of the library) ----
 .qa/
 .cache/
 node_modules/
@@ -7,6 +7,9 @@ node_modules/
 __pycache__/
 *.py[cod]
 .venv/
+
+# ---- Local deployment bundle (scripts/build-site.mjs) ----
+public/
 
 # ---- Logs, process state, temporary files ----
 *.log

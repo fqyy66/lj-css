@@ -1,6 +1,6 @@
 # 唯度设计 · 类名与交互约定（REFERENCE）
 
-> 面向组件库复用者与展示站贡献者。品牌与设计语言见 [`BRAND.md`](BRAND.md)；安装、构建与验收见 [`../README.md`](../README.md)；组件示例与可复制代码见 `/components.html`。
+> 面向组件库复用者与展示站贡献者。品牌与设计语言见 [`BRAND.md`](BRAND.md)；安装与构建见 [`../README.md`](../README.md)；组件示例与可复制代码见 `/components.html`。
 
 ## 1. 命名与 token
 
@@ -155,18 +155,19 @@ JS：点击 `[data-lj-tab]` 切换同容器内 `.is-active`、`aria-selected`、
 - 页面引用（根绝对路径）：`/dist/lanjun.css`、`/assets/css/site.css`、页面自己的 CSS；`/dist/lanjun.js`、`/assets/js/site.js`、页面自己的 JS。若部署在子路径下，请相应调整这些路径或使用静态托管的重写规则。
 - `site.js` 提供（各页无需重复实现）：
   - 主题切换：`[data-theme-toggle]` 切换 `document.documentElement.dataset.ljTheme`，持久化 `localStorage.lj-theme`；图标 `#i-sun` / `#i-moon` 由 CSS 控制显示。
-  - 顶栏滚动状态：给 `.site-header` 加 `.is-scrolled`（首页英雄区透明，滚动后毛玻璃纸感；其他页面始终纸感）。
+  - 顶栏滚动状态：给 `.site-header` 加 `.is-scrolled`（首页顶部透明，滚动后毛玻璃纸感；其他页面始终纸感）。
   - 移动端菜单：`[data-menu-toggle]` 切换 `.site-mobile-nav.is-open`；点链接 / Esc 关闭。
   - 入场动效：`[data-reveal]` 进入视口加 `.is-in`；可选 `data-reveal-delay="120"`（ms）。无 JS 时也可见（CSS 默认可见，仅 `.js-ready` 下隐藏）。
   - 复制：`[data-copy]`（值为待复制文本）或 `[data-copy-target="#selector"]`；复制成功加 `.is-copied` 并把按钮内文案临时改为“已复制”，可用 `window.ljCopy` 手动调用。含 `execCommand` 回退，便于非安全上下文（如局域网 IP）使用。
   - 平滑锚点（原生 `scroll-behavior`）与页脚年份 `[data-year]`。
 - 图标：`/assets/icons.svg#i-xxx`，用 `<svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-xxx"></use></svg>`；可用 id 见 `site/assets/icons.svg`。
 - 页面级脚本（`showcase.js`、`components.js`、`playground.js`、`patterns.js`）只处理各页演示交互；`components.js` 中的 `data-docs-*` 是文档页演示属性，不属于 `lanjun.js` 运行时契约。
+- 展示站的页面、截图、本地运行与部署说明见 [`site/README.md`](../site/README.md)。
 
 ## 5. 构建、校验与发布
 
 - `dist/lanjun.css` 由 `scripts/build.mjs` 拼接 `src/tokens.css + base.css + layout.css + components.css + utilities.css` 生成；`dist/lanjun.js` 从 `src/lanjun.js` 复制。不要直接编辑 `dist/`（构建会覆盖）。
-- 常用命令：`node scripts/build.mjs`（构建）、`node scripts/serve.mjs`（本地预览，默认 `0.0.0.0:8081`）、`node scripts/check.mjs`（静态完整性检查）。
-- 发布前建议：`node scripts/check.mjs` 通过；确认 `README.md`、`docs/QA.md` 与 `docs/screenshots/` 中的信息可公开；仓库不含密钥、内网地址与本地绝对路径。
-- 浏览器验收脚本与浏览器运行时为本地临时工具，不随仓库分发；验收记录见 [`QA.md`](QA.md)。
+- 常用命令：`node scripts/build.mjs`（构建核心库）、`node scripts/check.mjs`（静态完整性检查）、`node scripts/serve.mjs`（本地预览，默认 `0.0.0.0:8081`）、`node scripts/build-site.mjs`（打包展示站到 `public/`，用于静态部署；详见 [`site/README.md`](../site/README.md)）。
+- 发布前建议：`node scripts/check.mjs` 通过；确认 `README.md`、`site/README.md` 与 `site/screenshots/` 中的信息可公开；仓库不含密钥、内网地址与本地绝对路径。
+- 浏览器测试脚本与浏览器运行时为本地临时工具，不随仓库分发；静态检查、构建与预览可直接由 `scripts/` 复现。
 - 仓库许可：代码 Apache-2.0（[`LICENSE`](../LICENSE)）；字体 OFL 1.1 与图标许可（Feather MIT / Lucide ISC，[`docs/licenses/`](licenses/)）；第三方资源汇总见 [`THIRD_PARTY_NOTICES.md`](../THIRD_PARTY_NOTICES.md)。
