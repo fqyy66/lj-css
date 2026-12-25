@@ -1,5 +1,5 @@
 /* ==========================================================================
-   唯度造物 / IN PRACTICE — 三组真实界面：观澜 · 钧物 · 唯度
+   钧唯造物 / IN PRACTICE — 三组真实界面：观澜 · 钧物 · 钧唯
    页面专属样式（.pat-*）；外壳、组件与 token 由 dist/lanjun.css + site.css 提供。
    ========================================================================== */
 
@@ -530,7 +530,7 @@
 .pat-shop__foot-note { max-width: 48ch; font-size: 9px; line-height: 1.7; color: var(--lj-text-faint); }
 
 /* ==========================================================================
-   SCENE 03 · 唯度 / 品牌提案（固定玄澜）
+   SCENE 03 · 钧唯 / 品牌提案（固定玄澜）
    ========================================================================== */
 .pat-canvas--proposal {
   background:
@@ -657,7 +657,7 @@
 .pat-reserve .lj-modal__footer .lj-btn { gap: 6px; }
 
 /* ==========================================================================
-   BUILD · 用唯度搭建
+   BUILD · 用钧唯搭建
    ========================================================================== */
 .pat-build { padding-block: clamp(28px, 4vw, 56px) clamp(56px, 7vw, 96px); }
 .pat-build__card { position: relative; isolation: isolate; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 24px 44px; padding: clamp(26px, 4.4vw, 54px); color: var(--lj-text); background: var(--lj-bg); border: 1px solid var(--lj-border); border-radius: var(--lj-radius-2xl); box-shadow: var(--lj-shadow-lg); }

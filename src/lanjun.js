@@ -1,6 +1,6 @@
 /* ==========================================================================
- * 澜钧·唯度设计 — LJ Runtime (zero dependency)
- * LANJUN WEIDU DESIGN / TIDAL 1.0
+ * 澜·钧唯 CSS 库 — LJ Runtime (zero dependency)
+ * LANJUNWEI CSS / TIDAL 1.0
  *
  * Behaviours: overlays (modal + drawer), dropdowns, tabs, dismiss, toasts.
  * Auto-binds through data-lj-* attributes and event delegation.

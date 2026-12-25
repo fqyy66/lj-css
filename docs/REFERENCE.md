@@ -1,4 +1,4 @@
-# 唯度设计 · 类名与交互约定（REFERENCE）
+# 澜·钧唯 CSS 库 · 类名与交互约定（REFERENCE）
 
 > 面向组件库复用者与展示站贡献者。品牌与设计语言见 [`BRAND.md`](BRAND.md)；安装与构建见 [`../README.md`](../README.md)；组件示例与可复制代码见 `/components.html`。
 

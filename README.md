@@ -1,8 +1,8 @@
 <div align="center">
 
-# 澜钧 · 唯度设计
+# 澜·钧唯 CSS 库
 
-**LANJUN WEIDU DESIGN** · 潮汐版 TIDAL 1.0
+**LANJUNWEI CSS** · 潮汐版 TIDAL 1.0
 
 一套以东方潮汐为势、以钧瓷度量衡为尺的 **CSS 组件库**。
 
@@ -12,19 +12,20 @@
 
 ---
 
-## 一、什么是「澜钧·唯度设计」
+## 一、什么是「澜·钧唯 CSS 库」
 
-「澜钧·唯度设计」不是一个形容词的堆叠，而是一套关于 **动与衡** 的设计度量学。完整纲领见 [`docs/BRAND.md`](docs/BRAND.md)。
+「澜·钧唯 CSS 库」不是一个形容词的堆叠，而是一套关于 **动与衡** 的设计度量学。完整纲领见 [`docs/BRAND.md`](docs/BRAND.md)。
 
 | 字 | 本义 | 在界面里的落点 |
 | --- | --- | --- |
 | **澜** | 大波也；观澜而知势。水无常形，因器而方圆；潮有信期，来去皆有时。 | 流体的布局、随视口而生的节奏、潮汐般的渐变与有方向的动效——界面对人的回应与呼吸。 |
 | **钧** | 古之重量单位，三十斤为一钧；千钧之重，钧衡之平。钧亦是钧瓷——入窑一色，出窑万彩。 | 稳定的栅格、克制的字重、经得起推敲的对比度、可触的材质与窑变色彩——举重若轻的工艺感。 |
-| **唯度** | 唯，只；度，量也，亦为维度。唯度，即“只以度为尺”，又谐“维度”。 | 4px 一尺的度量系统；色度、明度、圆度、疏密四度可调；一套 token 贯通所有组件。 |
+| **唯** | 唯，只也、专也。只以度为尺，不堆砌、不喧哗。 | 克制的界面语汇：只保留必要的组件、色彩与动效，让每一处元素都有存在的理由。 |
+| **度** | 度，量也，亦为维度。 | 4px 一尺的度量系统；色度、明度、圆度、疏密四度可调；一套 token 贯通所有组件。 |
 
-**合题**：澜是势，钧是衡，唯度是尺。有势无衡则浮，有衡无势则滞；有衡有势而无尺，则万象失序。
+**合题**：澜是势，钧是衡，唯是专，度是尺。有势无衡则浮，有衡无势则滞；有衡有势而无度，则万象失序。
 
-因此风格不是“国风贴图”，而是 **流衡（Fluid Measure）**：玄澜与素绢的纸墨底色、钧瓷五色的釉光、宋体大字的编辑感、朱砂方印与度尺刻度，以及 12 栏网格和 4px 度量带来的精密秩序。
+「澜·钧唯」是气质，「度」是方法，「CSS 库」是落点。因此风格不是“国风贴图”，而是 **流衡（Fluid Measure）**：玄澜与素绢的纸墨底色、钧瓷五色的釉光、宋体大字的编辑感、朱砂方印与度尺刻度，以及 12 栏网格和 4px 度量带来的精密秩序。
 
 ## 二、快速开始
 
@@ -84,7 +85,7 @@ node scripts/check.mjs      # 静态完整性检查（5 个页面、5 份样式�
 
 完整 token 见 [`src/tokens.css`](src/tokens.css)；类名与扩展约定见 [`docs/REFERENCE.md`](docs/REFERENCE.md)。
 
-![澜钧·唯度设计](site/screenshots/01-home-hero.png)
+![澜·钧唯 CSS 库](site/screenshots/01-home-hero.png)
 
 ## 四、组件与运行时
 
@@ -125,13 +126,13 @@ node scripts/check.mjs      # 静态完整性检查（5 个页面、5 份样式�
 | [`docs/REFERENCE.md`](docs/REFERENCE.md) | 类名、token、运行时行为与展示站约定 |
 | [`site/README.md`](site/README.md) | 展示站页面、截图、运行与部署 |
 | [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) | 字体、图标等第三方许可（[`docs/licenses/`](docs/licenses/) 为许可全文） |
-| [`LICENSE`](LICENSE) | Apache License 2.0（版权行：`Copyright 2026 JunWei Lan (澜钧·唯度设计 / LANJUN WEIDU DESIGN)`） |
+| [`LICENSE`](LICENSE) | Apache License 2.0（版权行：`Copyright 2026 JunWei Lan (澜·钧唯 CSS 库 / LANJUNWEI CSS)`） |
 
 ---
 
 <div align="center">
 
-**澜钧·唯度设计** · 以澜为势，以钧为衡，唯度是从。
+**澜·钧唯 CSS 库** · 以澜为势，以钧为衡，以度为尺。
 
 `TIDAL 1.0` · 2026 · Made with 4px and patience.
 

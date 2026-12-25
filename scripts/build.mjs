@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* 澜钧·唯度设计 — build script (zero dependencies)
+/* 澜·钧唯 CSS 库 — build script (zero dependencies)
  * Concatenates src modules into dist/lanjun.css, copies runtime to dist/lanjun.js.
  * Usage: node scripts/build.mjs
  */
@@ -31,8 +31,8 @@ if (!parts.length) {
 }
 const banner = [
   "/*!",
-  " * 澜钧·唯度设计 — LANJUN WEIDU DESIGN · TIDAL " + version,
-  " * 以澜为势，以钧为衡，唯度是从。 / Fluid in motion. Weight in balance. One measure for every dimension.",
+  " * 澜·钧唯 CSS 库 — LANJUNWEI CSS · TIDAL " + version,
+  " * 以澜为势，以钧为衡，以度为尺。 / Fluid in motion. Weight in balance. One measure for every dimension.",
   " * CSS component library · zero dependency · 一尺 4px · 四度可调",
   " * Built " + date + " · Apache-2.0 · https://github.com/fqyy66/lj-css",
   " */",
@@ -50,7 +50,7 @@ if (existsSync(path.join(SRC, "lanjun.js"))) {
 }
 
 // small build manifest for the showcase footer / docs
-const manifest = { name: "lanjun-weidu", version, builtAt: new Date().toISOString(), cssBytes: Buffer.byteLength(css), missing };
+const manifest = { name: "lanjunwei-css", version, builtAt: new Date().toISOString(), cssBytes: Buffer.byteLength(css), missing };
 await writeFile(path.join(DIST, "build.json"), JSON.stringify(manifest, null, 2) + "\n", "utf8");
 
 const cssStat = await stat(path.join(DIST, "lanjun.css"));

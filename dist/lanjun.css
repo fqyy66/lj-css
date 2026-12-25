@@ -1,14 +1,14 @@
 @charset "UTF-8";
 /*!
- * 澜钧·唯度设计 — LANJUN WEIDU DESIGN · TIDAL 1.0.0
- * 以澜为势，以钧为衡，唯度是从。 / Fluid in motion. Weight in balance. One measure for every dimension.
+ * 澜·钧唯 CSS 库 — LANJUNWEI CSS · TIDAL 1.0.0
+ * 以澜为势，以钧为衡，以度为尺。 / Fluid in motion. Weight in balance. One measure for every dimension.
  * CSS component library · zero dependency · 一尺 4px · 四度可调
  * Built 2026-12-25 · Apache-2.0 · https://github.com/fqyy66/lj-css
  */
 /* ===== src/tokens.css ===== */
 /* ==========================================================================
-   澜钧·唯度设计 — Design Tokens
-   LANJUN WEIDU DESIGN / TIDAL 1.0
+   澜·钧唯 CSS 库 — Design Tokens
+   LANJUNWEI CSS / TIDAL 1.0
    一尺: 4px · 四度: 色度 / 明度 / 圆度 / 疏密
    ========================================================================== */
 
@@ -287,7 +287,7 @@
 
 /* ===== src/base.css ===== */
 /* ==========================================================================
-   澜钧·唯度设计 — Base / Reset
+   澜·钧唯 CSS 库 — Base / Reset
    ========================================================================== */
 
 *,
@@ -570,7 +570,7 @@ body.lj-no-scroll {
 
 /* ===== src/layout.css ===== */
 /* ==========================================================================
-   澜钧·唯度设计 — Layout / Grid
+   澜·钧唯 CSS 库 — Layout / Grid
    12 栏 · 间距 1 度 = 4px · 断点 sm 640 / md 768 / lg 1024 / xl 1280
    ========================================================================== */
 
@@ -703,9 +703,9 @@ body.lj-no-scroll {
 
 /* ===== src/components.css ===== */
 /* ==========================================================================
-   澜钧·唯度设计 — Components
-   LANJUN WEIDU DESIGN / TIDAL 1.0
-   以澜为势，以钧为衡，唯度是从。
+   澜·钧唯 CSS 库 — Components
+   LANJUNWEI CSS / TIDAL 1.0
+   以澜为势，以钧为衡，以度为尺。
 
    目录
    01 基础 / Buttons · Button group · Badge · Tag · Avatar · Seal · Divider · Quote
@@ -2677,7 +2677,7 @@ a.lj-list__item:hover { color: var(--lj-text-strong); }
 
 /* ===== src/utilities.css ===== */
 /* ==========================================================================
-   澜钧·唯度设计 — Utilities
+   澜·钧唯 CSS 库 — Utilities
    间距工具：数字即“度”，1 度 = 4px（如 .lj-p-4 = 16px）
    ========================================================================== */
 

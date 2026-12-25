@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* 澜钧·唯度设计 — build the showcase into public/ for static hosting (zero dependencies).
+/* 澜·钧唯 CSS 库 — build the showcase into public/ for static hosting (zero dependencies).
  * Copies site/ pages + assets into public/, and dist/ into public/dist/.
  * Docs-only files (site/README.md, site/screenshots/) stay out of the deployable bundle.
  * Usage: node scripts/build-site.mjs

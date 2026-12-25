@@ -1,4 +1,4 @@
-/* 澜钧·唯度设计 — landing-only interactions (atelier swatches, subscription, code tint) */
+/* 澜·钧唯 CSS 库 — landing-only interactions (atelier swatches, subscription, code tint) */
 (function () {
   "use strict";
 

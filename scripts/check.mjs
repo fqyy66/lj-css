@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* 澜钧·唯度设计 — static integrity check (zero dependencies).
+/* 澜·钧唯 CSS 库 — static integrity check (zero dependencies).
  * Verifies: required deliverables, local href/src references, fragments, CSS url() assets,
  * data-copy targets, and no obvious placeholder text.
  * Usage: node scripts/check.mjs

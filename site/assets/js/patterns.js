@@ -1,5 +1,5 @@
 /* ==========================================================================
- * 唯度造物 / IN PRACTICE — 场景切换、观澜潮汐台、钧物选物、唯度提案预约
+ * 钧唯造物 / IN PRACTICE — 场景切换、观澜潮汐台、钧物选物、钧唯提案预约
  * 依赖：dist/lanjun.js（window.LJ）与 site.js；若运行时缺失，页面自带降级。
  * ========================================================================== */
 (function () {
@@ -46,8 +46,8 @@
   /* ========================================================================
    * 01 · 场景切换
    * ====================================================================== */
-  var SCENES = ["guanlan", "junwu", "weidu"];
-  var SCENE_NAMES = { guanlan: "01 观澜 · 潮汐观测台", junwu: "02 钧物 · 窑器选物", weidu: "03 唯度 · 品牌提案" };
+  var SCENES = ["guanlan", "junwu", "junwei"];
+  var SCENE_NAMES = { guanlan: "01 观澜 · 潮汐观测台", junwu: "02 钧物 · 窑器选物", junwei: "03 钧唯 · 品牌提案" };
   var currentScene = "guanlan";
 
   function activateScene(id, options) {
@@ -466,7 +466,7 @@
   }
 
   /* ========================================================================
-   * 04 · 唯度 · 品牌提案：预约表单
+   * 04 · 钧唯 · 品牌提案：预约表单
    * ====================================================================== */
   var reserveForm = $("[data-reserve-form]");
   var reserveOverlay = document.getElementById("pat-reserve");
@@ -573,7 +573,7 @@
     var patToast = target.closest("[data-pat-toast]");
     if (patToast) {
       event.preventDefault();
-      toast({ title: "唯度提案", message: patToast.getAttribute("data-pat-toast") || "", tone: "info", duration: 3600 });
+      toast({ title: "钧唯提案", message: patToast.getAttribute("data-pat-toast") || "", tone: "info", duration: 3600 });
       return;
     }
     var shopToast = target.closest("[data-shop-toast]");

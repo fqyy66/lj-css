@@ -1,5 +1,5 @@
 /* ==========================================================================
-   澜钧·唯度设计 — 组件库文档页 / Component Index
+   澜·钧唯 CSS 库 — 组件库文档页 / Component Index
    Scope: .docs-* only (never overrides .lj-* components).
    ========================================================================== */
 
@@ -514,7 +514,7 @@ body.docs-searching .docs-component:last-child { border-bottom: 0; }
 
 /* ---- Outro ----------------------------------------------------------------- */
 .docs-outro { position: relative; overflow: hidden; margin-top: 0; padding: clamp(46px, 7vw, 82px) 0 clamp(50px, 7vw, 78px); color: var(--lj-ink-text); background-color: var(--lj-ink-900); background-image: radial-gradient(80% 110% at 92% 0%, color-mix(in srgb, var(--lj-jade-400) 26%, transparent), transparent 62%), radial-gradient(70% 90% at 2% 100%, color-mix(in srgb, var(--lj-copper-400) 22%, transparent), transparent 64%), linear-gradient(160deg, var(--lj-ink-700), var(--lj-ink-900) 60%, var(--lj-ink-950)); border-top: 1px solid var(--lj-ink-border); }
-.docs-outro::after { content: "唯度"; position: absolute; right: -0.06em; bottom: -0.22em; font-family: var(--lj-font-serif); font-size: clamp(7rem, 17vw, 13rem); font-weight: 700; line-height: 1; letter-spacing: 0.06em; color: transparent; -webkit-text-stroke: 1px color-mix(in srgb, var(--lj-ink-text) 12%, transparent); pointer-events: none; user-select: none; white-space: nowrap; }
+.docs-outro::after { content: "钧唯"; position: absolute; right: -0.06em; bottom: -0.22em; font-family: var(--lj-font-serif); font-size: clamp(7rem, 17vw, 13rem); font-weight: 700; line-height: 1; letter-spacing: 0.06em; color: transparent; -webkit-text-stroke: 1px color-mix(in srgb, var(--lj-ink-text) 12%, transparent); pointer-events: none; user-select: none; white-space: nowrap; }
 .docs-outro__inner { position: relative; z-index: 1; display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 24px 40px; }
 .docs-outro__copy { min-width: 0; max-width: 34rem; }
 .docs-outro__eyebrow { margin-bottom: 12px; color: var(--lj-ink-accent); }

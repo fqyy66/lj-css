@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* 澜钧·唯度设计 — zero-dependency static showcase server
+/* 澜·钧唯 CSS 库 — zero-dependency static showcase server
  * Serves site/ at / and dist/ at /dist/. Default: 0.0.0.0:8081
  */
 import http from "node:http";
@@ -81,7 +81,7 @@ const server = http.createServer((req, res) => {
   };
 
   if (resolved && resolved.health) {
-    const body = JSON.stringify({ ok: true, service: "lanjun-weidu-showcase", port: PORT, uptime: Math.round(process.uptime()) });
+    const body = JSON.stringify({ ok: true, service: "lanjunwei-css-showcase", port: PORT, uptime: Math.round(process.uptime()) });
     res.writeHead(200, { ...baseHeaders, "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" });
     res.end(method === "HEAD" ? undefined : body);
     return;
@@ -130,7 +130,7 @@ server.on("error", (err) => {
 });
 
 server.listen(PORT, HOST, () => {
-  console.log(`澜钧·唯度设计 showcase running at http://${HOST}:${PORT} (root: ${ROOT})`);
+  console.log(`澜·钧唯 CSS 库 showcase running at http://${HOST}:${PORT} (root: ${ROOT})`);
 });
 
 for (const sig of ["SIGINT", "SIGTERM"]) {

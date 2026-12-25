@@ -39,4 +39,4 @@
 
 ## 演示内容
 
-品牌名「澜钧·唯度设计 / LANJUN WEIDU DESIGN」、文案、人物、活动（2027.01.17 · 杭州 · 澜屿艺术中心）、配送与工具品牌泛称，以及展示用域名（`tide.lanjun.example`、`junwu.lanjun.example`、`lanjun.example`）均为虚构示例，仅用于展示组件与界面场景，不代表真实主体、活动或联系渠道。联系邮箱使用 RFC 2606 保留域名 `.example`（如 `hello@lanjun.example`），不会投递到真实主体。如用于真实业务，请替换为实际信息。
+品牌名「澜·钧唯 CSS 库 / LANJUNWEI CSS」、文案、人物、活动（2027.01.17 · 杭州 · 澜屿艺术中心）、配送与工具品牌泛称，以及展示用域名（`tide.lanjun.example`、`junwu.lanjun.example`、`lanjun.example`）均为虚构示例，仅用于展示组件与界面场景，不代表真实主体、活动或联系渠道。联系邮箱使用 RFC 2606 保留域名 `.example`（如 `hello@lanjun.example`），不会投递到真实主体。如用于真实业务，请替换为实际信息。

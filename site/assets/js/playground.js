@@ -1,5 +1,5 @@
 /* ==========================================================================
- * 唯度工坊 / PLAYGROUND — 四度窑变
+ * 钧唯工坊 / PLAYGROUND — 四度窑变
  * 四度：色度（釉色）/ 明度（素绢·玄澜）/ 圆度（0–24°）/ 疏密（紧凑·标准·舒展）
  * 预览容器独立主题与变量；整页外壳由 site.js 的 html[data-lj-theme] 控制。
  * ========================================================================== */
@@ -279,10 +279,10 @@
     var rv = radiusVars(state.radius);
     var p = g[state.theme];
     var L = [];
-    L.push("/* 唯度工坊 · 四度窑变配方");
+    L.push("/* 钧唯工坊 · 四度窑变配方");
     L.push("   配方：" + r.name + " / " + (r.preset ? "No. " + r.no : "自定窑方"));
     L.push("   色度 " + g.name + "（" + g.en + "） · 明度 " + t.name + " · 圆度 " + state.radius + "° · 疏密 " + d.name);
-    L.push("   生成自 /playground.html · 澜钧·唯度设计 TIDAL 1.0 */");
+    L.push("   生成自 /playground.html · 澜·钧唯 CSS 库 TIDAL 1.0 */");
     L.push("");
     L.push(":root {");
     L.push("  /* 圆度 · " + state.radius + "° */");
@@ -579,7 +579,7 @@
   function shareRecipe() {
     var r = recipeInfo();
     var url = (location.origin || "") + "/playground.html";
-    var text = "唯度工坊 · 四度窑变\n配方：" + r.name + "\n" + degreesText() + "\n" + url;
+    var text = "钧唯工坊 · 四度窑变\n配方：" + r.name + "\n" + degreesText() + "\n" + url;
     copyText(text).then(function (ok) {
       if (ok) toast({ title: "试片已复制", message: "配方 " + r.name + " 已复制，可分享给同窑好友。", tone: "success", duration: 3000 });
       else toast({ title: "分享未成功", message: "浏览器未允许写入剪贴板，请稍后再试。", tone: "warning" });

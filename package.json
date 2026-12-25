@@ -1,8 +1,8 @@
 {
-  "name": "lanjun-weidu",
+  "name": "lanjunwei-css",
   "version": "1.0.0",
   "private": true,
-  "description": "澜钧·唯度设计 — LANJUN WEIDU DESIGN · 东方潮汐 × 钧瓷度量的 CSS 组件库与展示网站",
+  "description": "澜·钧唯 CSS 库 — LANJUNWEI CSS · 东方潮汐 × 钧瓷度量的 CSS 组件库与展示网站",
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
@@ -11,7 +11,7 @@
     "start": "node scripts/serve.mjs",
     "check": "node scripts/check.mjs"
   },
-  "keywords": ["css", "design-system", "component-library", "lanjun", "weidu"],
+  "keywords": ["css", "design-system", "component-library", "lanjunwei", "tidal"],
   "license": "Apache-2.0",
   "repository": {
     "type": "git",

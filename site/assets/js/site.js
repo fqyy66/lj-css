@@ -1,4 +1,4 @@
-/* 澜钧·唯度设计 — shared showcase shell behaviours (theme, nav, reveal, copy) */
+/* 澜·钧唯 CSS 库 — shared showcase shell behaviours (theme, nav, reveal, copy) */
 (function () {
   "use strict";
   var root = document.documentElement;
