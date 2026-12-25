@@ -1,0 +1,278 @@
+/* ==========================================================================
+   澜钧·唯度设计 — Design Tokens
+   LANJUN WEIDU DESIGN / TIDAL 1.0
+   一尺: 4px · 四度: 色度 / 明度 / 圆度 / 疏密
+   ========================================================================== */
+
+:root,
+[data-lj-theme="light"] {
+  color-scheme: light;
+
+  /* ---- 一尺 · Measure ---------------------------------------------------- */
+  --lj-unit: 4px;
+  --lj-space-1: 4px;
+  --lj-space-2: 8px;
+  --lj-space-3: 12px;
+  --lj-space-4: 16px;
+  --lj-space-5: 20px;
+  --lj-space-6: 24px;
+  --lj-space-7: 28px;
+  --lj-space-8: 32px;
+  --lj-space-9: 40px;
+  --lj-space-10: 48px;
+  --lj-space-11: 56px;
+  --lj-space-12: 64px;
+  --lj-space-13: 80px;
+  --lj-space-14: 96px;
+  --lj-space-15: 128px;
+  --lj-space-16: 160px;
+
+  /* ---- 釉色原色 · Glaze palette ------------------------------------------ */
+  --lj-ink-950: #051012;
+  --lj-ink-900: #081416;
+  --lj-ink-800: #0D1D1F;
+  --lj-ink-700: #142B2E;
+  --lj-ink-600: #1E3D40;
+  --lj-ink-500: #2B5356;
+  --lj-paper-50: #FCF9F3;
+  --lj-paper-100: #F6F1E7;
+  --lj-paper-200: #ECE5D7;
+  --lj-paper-300: #DBD1BE;
+  --lj-paper-400: #C5B8A0;
+  --lj-jade-50: #EDF5F2;
+  --lj-jade-100: #D8EBE6;
+  --lj-jade-200: #AFD2CB;
+  --lj-jade-300: #82B8AF;
+  --lj-jade-400: #4F998F;
+  --lj-jade-500: #2F7F77;
+  --lj-jade-600: #1E5E58;
+  --lj-jade-700: #174B46;
+  --lj-jade-800: #103A36;
+  --lj-jade-900: #0B2A27;
+  --lj-copper-200: #F1E4D2;
+  --lj-copper-300: #E3BE8B;
+  --lj-copper-400: #D4A46A;
+  --lj-copper-500: #BC864A;
+  --lj-copper-600: #A16F38;
+  --lj-copper-700: #8E5E2C;
+  --lj-copper-800: #6E4A22;
+  --lj-cinnabar-300: #F0B5A3;
+  --lj-cinnabar-400: #E0745A;
+  --lj-cinnabar-500: #CE5A3F;
+  --lj-cinnabar-600: #B8442F;
+  --lj-cinnabar-700: #8F3424;
+  --lj-plum-300: #D3B8CF;
+  --lj-plum-400: #B48AAE;
+  --lj-plum-500: #92688C;
+  --lj-plum-600: #744E6F;
+  --lj-plum-700: #573A54;
+  --lj-celadon-300: #B7D2CC;
+  --lj-celadon-400: #93BAB3;
+  --lj-celadon-500: #6E9E98;
+  --lj-celadon-600: #4A7F79;
+
+  /* ---- 明度 · Light: 素绢 ------------------------------------------------- */
+  --lj-bg: #F6F1E7;
+  --lj-bg-deep: #EFE8DA;
+  --lj-surface: #FCF9F3;
+  --lj-surface-2: #F1EBDE;
+  --lj-surface-3: #E8E0D0;
+  --lj-text: #14282A;
+  --lj-text-strong: #071214;
+  --lj-text-muted: #52635F;
+  --lj-text-faint: #5C6A66;
+  --lj-text-inverse: #F7F3EA;
+  --lj-border: rgba(20, 40, 42, 0.13);
+  --lj-border-strong: rgba(20, 40, 42, 0.28);
+  --lj-border-subtle: rgba(20, 40, 42, 0.07);
+
+  --lj-primary: #1E5E58;
+  --lj-primary-hover: #174B46;
+  --lj-primary-active: #103A36;
+  --lj-primary-fg: #FBF8F1;
+  --lj-primary-soft: #DCEBE7;
+  --lj-primary-soft-fg: #143F3B;
+
+  --lj-accent: #8E5E2C;
+  --lj-accent-hover: #7A5026;
+  --lj-accent-active: #63401E;
+  --lj-accent-fg: #FBF8F1;
+  --lj-accent-soft: #F1E4D2;
+  --lj-accent-soft-fg: #6E4A22;
+
+  --lj-success: #2F7D5B;
+  --lj-success-soft: #DEEDE4;
+  --lj-success-fg: #1B543A;
+  --lj-warning: #B07C26;
+  --lj-warning-soft: #F7ECD3;
+  --lj-warning-fg: #6F4B10;
+  --lj-danger: #B8442F;
+  --lj-danger-hover: #A03826;
+  --lj-danger-soft: #F8DFD8;
+  --lj-danger-fg: #7E2E1E;
+  --lj-info: #2F6E78;
+  --lj-info-soft: #DCEBEF;
+  --lj-info-fg: #1D4B54;
+
+  /* 深色区域的“恒暗”语义（不随主题翻转，用于 ink 卡片 / 代码纸 / 英雄区） */
+  --lj-ink-bg: #081416;
+  --lj-ink-bg-soft: #0D1D1F;
+  --lj-ink-text: #F5F0E6;
+  --lj-ink-muted: #A6B3AE;
+  --lj-ink-faint: #879590;
+  --lj-ink-border: rgba(245, 240, 230, 0.15);
+  --lj-ink-border-strong: rgba(245, 240, 230, 0.3);
+  --lj-ink-primary: #93C6BC;
+  --lj-ink-accent: #D9AC74;
+
+  /* ---- 字体 · Type ------------------------------------------------------- */
+  --lj-font-display: "Cormorant Garamond", "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --lj-font-serif: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --lj-font-sans: "Manrope", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+  --lj-font-mono: "IBM Plex Mono", "SFMono-Regular", "Cascadia Code", "Consolas", monospace;
+
+  --lj-text-2xs: 0.6875rem;
+  --lj-text-xs: 0.75rem;
+  --lj-text-sm: 0.8125rem;
+  --lj-text-md: 0.9375rem;
+  --lj-text-base: 1rem;
+  --lj-text-lg: 1.125rem;
+  --lj-text-xl: 1.375rem;
+  --lj-text-2xl: 1.75rem;
+  --lj-text-3xl: 2.25rem;
+  --lj-text-4xl: 3rem;
+  --lj-text-5xl: 4rem;
+  --lj-text-6xl: 5.25rem;
+
+  --lj-leading-tight: 1.08;
+  --lj-leading-snug: 1.28;
+  --lj-leading-normal: 1.65;
+  --lj-leading-relaxed: 1.8;
+  --lj-tracking-tight: -0.02em;
+  --lj-tracking-wide: 0.08em;
+  --lj-tracking-wider: 0.16em;
+
+  /* ---- 圆度 · Radius ----------------------------------------------------- */
+  --lj-radius-xs: 4px;
+  --lj-radius-sm: 8px;
+  --lj-radius-md: 12px;
+  --lj-radius-lg: 18px;
+  --lj-radius-xl: 26px;
+  --lj-radius-2xl: 34px;
+  --lj-radius-full: 999px;
+
+  /* ---- 疏密 · Density controls ------------------------------------------- */
+  --lj-control-h-sm: 32px;
+  --lj-control-h: 42px;
+  --lj-control-h-lg: 52px;
+  --lj-control-px: 18px;
+  --lj-card-pad: 28px;
+  --lj-table-cell-py: 14px;
+  --lj-gutter: 24px;
+
+  /* ---- 影与光 · Elevation ------------------------------------------------ */
+  --lj-shadow-xs: 0 1px 2px rgba(7, 18, 20, 0.05);
+  --lj-shadow-sm: 0 2px 8px rgba(7, 18, 20, 0.06), 0 1px 2px rgba(7, 18, 20, 0.04);
+  --lj-shadow-md: 0 12px 32px -12px rgba(7, 18, 20, 0.18), 0 2px 8px rgba(7, 18, 20, 0.05);
+  --lj-shadow-lg: 0 32px 64px -24px rgba(7, 18, 20, 0.26), 0 8px 24px -12px rgba(7, 18, 20, 0.12);
+  --lj-shadow-glow: 0 0 0 1px rgba(188, 134, 74, 0.22), 0 18px 48px -18px rgba(188, 134, 74, 0.35);
+
+  /* ---- 动效 · Motion ----------------------------------------------------- */
+  --lj-ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --lj-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --lj-ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --lj-dur-fast: 140ms;
+  --lj-dur: 240ms;
+  --lj-dur-slow: 480ms;
+
+  /* ---- 层级 · Z ---------------------------------------------------------- */
+  --lj-z-header: 100;
+  --lj-z-dropdown: 300;
+  --lj-z-overlay: 700;
+  --lj-z-toast: 900;
+
+  /* ---- 焦点 · Focus ------------------------------------------------------ */
+  --lj-focus-ring: 0 0 0 2px var(--lj-bg), 0 0 0 4px color-mix(in srgb, var(--lj-primary) 58%, transparent);
+  --lj-focus-color: color-mix(in srgb, var(--lj-primary) 58%, transparent);
+
+  /* ---- 布局 · Layout ----------------------------------------------------- */
+  --lj-container: 1240px;
+  --lj-container-narrow: 880px;
+  --lj-header-h: 76px;
+}
+
+/* ==========================================================================
+   玄澜 · Dark theme — apply on <html> or any local container
+   ========================================================================== */
+[data-lj-theme="dark"] {
+  color-scheme: dark;
+  --lj-bg: #081416;
+  --lj-bg-deep: #061012;
+  --lj-surface: #0D1D1F;
+  --lj-surface-2: #122629;
+  --lj-surface-3: #183134;
+  --lj-text: #EFEBE0;
+  --lj-text-strong: #FCF9F2;
+  --lj-text-muted: #9DADA8;
+  --lj-text-faint: #8C9E98;
+  --lj-text-inverse: #0B181A;
+  --lj-border: rgba(240, 236, 225, 0.14);
+  --lj-border-strong: rgba(240, 236, 225, 0.32);
+  --lj-border-subtle: rgba(240, 236, 225, 0.07);
+
+  --lj-primary: #93C6BC;
+  --lj-primary-hover: #AED9D1;
+  --lj-primary-active: #7DB5AB;
+  --lj-primary-fg: #08201E;
+  --lj-primary-soft: rgba(147, 198, 188, 0.14);
+  --lj-primary-soft-fg: #B7DFD8;
+
+  --lj-accent: #D9AC74;
+  --lj-accent-hover: #E8BF8B;
+  --lj-accent-active: #C99B62;
+  --lj-accent-fg: #231607;
+  --lj-accent-soft: rgba(217, 172, 116, 0.14);
+  --lj-accent-soft-fg: #EBCBA2;
+
+  --lj-success: #7FC9A0;
+  --lj-success-soft: rgba(127, 201, 160, 0.14);
+  --lj-success-fg: #A9E0C2;
+  --lj-warning: #E1B66B;
+  --lj-warning-soft: rgba(225, 182, 107, 0.14);
+  --lj-warning-fg: #F0D19C;
+  --lj-danger: #EB8B75;
+  --lj-danger-hover: #F2A18E;
+  --lj-danger-soft: rgba(235, 139, 117, 0.14);
+  --lj-danger-fg: #F5B4A5;
+  --lj-info: #8DC5D2;
+  --lj-info-soft: rgba(141, 197, 210, 0.14);
+  --lj-info-fg: #B6DCE5;
+
+  --lj-shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --lj-shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.35);
+  --lj-shadow-md: 0 16px 40px -16px rgba(0, 0, 0, 0.6), 0 2px 8px rgba(0, 0, 0, 0.3);
+  --lj-shadow-lg: 0 40px 80px -28px rgba(0, 0, 0, 0.7), 0 12px 32px -16px rgba(0, 0, 0, 0.4);
+  --lj-shadow-glow: 0 0 0 1px rgba(217, 172, 116, 0.26), 0 18px 48px -18px rgba(217, 172, 116, 0.28);
+}
+
+/* ==========================================================================
+   疏密 · Density presets — apply on <html> or any local container
+   ========================================================================== */
+[data-lj-density="compact"] {
+  --lj-control-h-sm: 28px;
+  --lj-control-h: 36px;
+  --lj-control-h-lg: 44px;
+  --lj-control-px: 14px;
+  --lj-card-pad: 20px;
+  --lj-table-cell-py: 10px;
+  --lj-gutter: 16px;
+}
+[data-lj-density="spacious"] {
+  --lj-control-h-sm: 36px;
+  --lj-control-h: 48px;
+  --lj-control-h-lg: 58px;
+  --lj-control-px: 22px;
+  --lj-card-pad: 36px;
+  --lj-table-cell-py: 18px;
+  --lj-gutter: 32px;
+}

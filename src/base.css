@@ -1,0 +1,281 @@
+/* ==========================================================================
+   澜钧·唯度设计 — Base / Reset
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--lj-header-h) + 24px);
+  tab-size: 4;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--lj-font-sans);
+  font-size: var(--lj-text-base);
+  font-weight: 400;
+  line-height: var(--lj-leading-normal);
+  color: var(--lj-text);
+  background-color: var(--lj-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+:where(h1, h2, h3, h4, h5, h6) {
+  margin: 0;
+  font-family: var(--lj-font-display);
+  font-weight: 500;
+  line-height: var(--lj-leading-snug);
+  letter-spacing: var(--lj-tracking-tight);
+  color: var(--lj-text-strong);
+  text-wrap: balance;
+}
+
+h1 { font-size: clamp(2.5rem, 5vw, 4.5rem); line-height: 1.02; }
+h2 { font-size: clamp(2rem, 3.4vw, 3.25rem); line-height: 1.06; }
+h3 { font-size: clamp(1.5rem, 2.2vw, 2rem); line-height: 1.15; }
+h4 { font-size: var(--lj-text-xl); line-height: 1.25; }
+h5 { font-size: var(--lj-text-lg); line-height: 1.35; }
+h6 { font-size: var(--lj-text-base); line-height: 1.4; letter-spacing: 0; }
+
+:where(p, figure, blockquote, dl, dd, pre, hr) {
+  margin: 0;
+}
+
+:where(ul, ol) {
+  margin: 0;
+  padding-left: 1.25em;
+}
+
+:where(a) {
+  color: var(--lj-primary);
+  text-decoration: none;
+  transition: color var(--lj-dur-fast) var(--lj-ease);
+}
+:where(a):hover {
+  color: var(--lj-primary-hover);
+}
+
+:where(strong, b) {
+  font-weight: 600;
+  color: var(--lj-text-strong);
+}
+
+:where(small) {
+  font-size: var(--lj-text-sm);
+}
+
+:where(img, video) {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+:where(svg) {
+  max-width: 100%;
+}
+
+:where(button, input, select, textarea) {
+  font: inherit;
+  color: inherit;
+}
+
+:where(button) {
+  cursor: pointer;
+}
+
+:where(table) {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+:where(hr) {
+  border: 0;
+  border-top: 1px solid var(--lj-border);
+}
+
+::selection {
+  background: var(--lj-primary);
+  color: var(--lj-primary-fg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--lj-primary);
+  outline-offset: 3px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* ---- 品牌母题与通用排版 -------------------------------------------------- */
+.lj-display {
+  font-family: var(--lj-font-display);
+  font-weight: 500;
+  line-height: 0.98;
+  letter-spacing: -0.025em;
+  color: var(--lj-text-strong);
+}
+.lj-serif { font-family: var(--lj-font-serif); }
+.lj-sans { font-family: var(--lj-font-sans); }
+.lj-mono { font-family: var(--lj-font-mono); font-variant-numeric: tabular-nums; }
+.lj-num { font-variant-numeric: tabular-nums; font-feature-settings: "tnum" 1; }
+.lj-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--lj-font-mono);
+  font-size: var(--lj-text-2xs);
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: var(--lj-tracking-wider);
+  text-transform: uppercase;
+  color: var(--lj-text-muted);
+}
+.lj-eyebrow::before {
+  content: "";
+  width: 18px;
+  height: 1px;
+  background: var(--lj-accent);
+  flex: none;
+}
+.lj-eyebrow--plain::before { display: none; }
+.lj-lead {
+  font-size: clamp(1.0625rem, 1.5vw, 1.25rem);
+  line-height: 1.8;
+  color: var(--lj-text-muted);
+  text-wrap: pretty;
+}
+.lj-muted { color: var(--lj-text-muted); }
+.lj-faint { color: var(--lj-text-faint); }
+.lj-accent-text { color: var(--lj-accent); }
+.lj-primary-text { color: var(--lj-primary); }
+.lj-gradient-text {
+  background: linear-gradient(100deg, var(--lj-primary) 0%, var(--lj-accent) 52%, var(--lj-primary) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.lj-icon {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  flex: none;
+  vertical-align: -0.14em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.lj-icon--sm { width: 0.875em; height: 0.875em; }
+.lj-icon--lg { width: 1.25em; height: 1.25em; }
+
+.lj-kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.7em;
+  padding: 2px 7px;
+  font-family: var(--lj-font-mono);
+  font-size: 0.72em;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--lj-text);
+  background: var(--lj-surface);
+  border: 1px solid var(--lj-border);
+  border-bottom-width: 2px;
+  border-radius: var(--lj-radius-xs);
+  box-shadow: var(--lj-shadow-xs);
+}
+.lj-code {
+  font-family: var(--lj-font-mono);
+  font-size: 0.86em;
+  padding: 0.15em 0.42em;
+  color: var(--lj-primary-soft-fg);
+  background: var(--lj-primary-soft);
+  border-radius: var(--lj-radius-xs);
+  white-space: nowrap;
+}
+
+.lj-sr-only {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.lj-skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 2000;
+  padding: 10px 18px;
+  font-family: var(--lj-font-sans);
+  font-size: var(--lj-text-sm);
+  font-weight: 600;
+  color: var(--lj-primary-fg);
+  background: var(--lj-primary);
+  border-radius: var(--lj-radius-full);
+  transform: translateY(-160%);
+  transition: transform var(--lj-dur) var(--lj-ease);
+}
+.lj-skip-link:focus { transform: translateY(0); outline: none; }
+
+/* 编辑式正文，供文章 / 说明使用 */
+.lj-prose {
+  max-width: 68ch;
+  font-size: var(--lj-text-base);
+  line-height: 1.85;
+  color: var(--lj-text);
+}
+.lj-prose > * + * { margin-top: 1.1em; }
+.lj-prose h2,
+.lj-prose h3 { margin-top: 1.8em; }
+.lj-prose p { color: var(--lj-text); }
+.lj-prose a { text-decoration: underline; text-underline-offset: 3px; }
+.lj-prose ul,
+.lj-prose ol { padding-left: 1.4em; }
+.lj-prose li + li { margin-top: 0.4em; }
+.lj-prose blockquote {
+  padding-left: 1.25em;
+  border-left: 2px solid var(--lj-accent);
+  font-family: var(--lj-font-serif);
+  font-size: 1.15em;
+  color: var(--lj-text-muted);
+}
+
+/* 锁定页面滚动（弹窗 / 抽屉打开时由 LJ 运行时添加） */
+.lj-no-scroll,
+body.lj-no-scroll {
+  overflow: hidden;
+}
+
+/* 减弱动态效果 */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

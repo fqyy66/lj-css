@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lj-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>唯度造物 · IN PRACTICE · 澜钧·唯度设计</title>
+  <meta name="description" content="唯度造物：用唯度组件库搭建的三组真实界面——观澜·潮汐观测台、钧物·窑器选物、唯度·品牌提案。可切换、可交互、可拆解的造物现场。">
+  <meta name="theme-color" content="#F6F1E7">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/noto-serif-sc-subset.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/noto-sans-sc-subset.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/dist/lanjun.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/patterns.css">
+  <script src="/dist/lanjun.js" defer></script>
+  <script src="/assets/js/site.js" defer></script>
+  <script src="/assets/js/patterns.js" defer></script>
+</head>
+<body class="page-patterns" data-page="patterns">
+<a class="lj-skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header" data-site-header>
+  <div class="site-header__inner">
+    <a class="site-brand" href="/" aria-label="澜钧·唯度设计 首页">
+      <span class="site-brand__seal" aria-hidden="true">钧</span>
+      <span class="site-brand__text">
+        <span class="site-brand__name">澜钧<span class="site-brand__dot">·</span>唯度</span>
+        <span class="site-brand__sub">LANJUN WEIDU DESIGN</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a class="site-nav__link" href="/" data-nav="home">首页</a>
+      <a class="site-nav__link" href="/components.html" data-nav="docs">组件库</a>
+      <a class="site-nav__link is-active" href="/patterns.html" data-nav="patterns" aria-current="page">造物</a>
+      <a class="site-nav__link" href="/playground.html" data-nav="lab">工坊</a>
+    </nav>
+    <div class="site-actions">
+      <button class="site-icon-btn" type="button" data-theme-toggle aria-label="切换明暗主题" title="切换明暗主题">
+        <svg class="lj-icon site-theme-icon site-theme-icon--sun" aria-hidden="true"><use href="/assets/icons.svg#i-sun"></use></svg>
+        <svg class="lj-icon site-theme-icon site-theme-icon--moon" aria-hidden="true"><use href="/assets/icons.svg#i-moon"></use></svg>
+      </button>
+      <a class="site-cta" href="/components.html#install">获取样式 <svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-arrow-up-right"></use></svg></a>
+      <button class="site-menu-btn site-icon-btn" type="button" data-menu-toggle aria-label="打开菜单" aria-expanded="false">
+        <svg class="lj-icon site-menu-icon--open" aria-hidden="true"><use href="/assets/icons.svg#i-menu"></use></svg>
+        <svg class="lj-icon site-menu-icon--close" aria-hidden="true"><use href="/assets/icons.svg#i-x"></use></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="site-mobile-nav" data-mobile-nav>
+  <nav aria-label="移动端导航">
+    <a href="/">首页 <span>Home</span></a>
+    <a href="/components.html">组件库 <span>Components</span></a>
+    <a href="/patterns.html">造物 <span>In Practice</span></a>
+    <a href="/playground.html">工坊 <span>Playground</span></a>
+  </nav>
+  <p class="site-mobile-nav__motto">以澜为势，以钧为衡，唯度是从。</p>
+</div>
+
+<main id="main">
+<div class="pat-page">
+  <!-- ============================================================ HERO -->
+  <section class="pat-hero" aria-labelledby="pat-title">
+    <div class="pat-hero__atmos" aria-hidden="true">
+      <span class="pat-hero__glow pat-hero__glow--a"></span>
+      <span class="pat-hero__glow pat-hero__glow--b"></span>
+      <span class="pat-hero__grid"></span>
+      <span class="pat-hero__grain"></span>
+    </div>
+    <div class="site-container pat-hero__inner">
+      <div class="pat-hero__copy">
+        <p class="lj-eyebrow">唯度造物 · IN PRACTICE</p>
+        <h1 class="pat-hero__title" id="pat-title">把一尺四度，<br><span class="pat-hero__title-em">放进真实的界面</span>。</h1>
+        <p class="pat-hero__lead">三组由唯度组件库搭建的真实界面：一座观测潮汐的数据台，一间窑火未冷的选物铺，一份关于「澜钧·唯度」的品牌提案。它们不是样张，而是可以被触碰、被切换、被使用的造物。</p>
+        <div class="pat-hero__meta" aria-label="造物概览">
+          <div class="pat-hero__stat"><span class="pat-hero__stat-num">03</span><span class="pat-hero__stat-label">组场景<small>SCENES</small></span></div>
+          <div class="pat-hero__stat"><span class="pat-hero__stat-num">30+</span><span class="pat-hero__stat-label">真实组件<small>COMPONENTS</small></span></div>
+          <div class="pat-hero__stat"><span class="pat-hero__stat-num">00</span><span class="pat-hero__stat-label">外链依赖<small>EXTERNAL</small></span></div>
+        </div>
+      </div>
+      <nav class="pat-hero__index" aria-label="造物索引">
+        <p class="pat-hero__index-head"><span>造物索引</span><span>INDEX / 01—03</span></p>
+        <a class="pat-hero__index-item" href="#guanlan" data-pat-jump="guanlan">
+          <span class="pat-hero__index-no">01</span>
+          <span class="pat-hero__index-body"><span class="pat-hero__index-name">观澜 · 潮汐观测台</span><span class="pat-hero__index-en">TIDE OBSERVATORY / DATA CONSOLE</span></span>
+          <svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-arrow-right"></use></svg>
+        </a>
+        <a class="pat-hero__index-item" href="#junwu" data-pat-jump="junwu">
+          <span class="pat-hero__index-no">02</span>
+          <span class="pat-hero__index-body"><span class="pat-hero__index-name">钧物 · 窑器选物</span><span class="pat-hero__index-en">JUNWU / KILN OBJECTS</span></span>
+          <svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-arrow-right"></use></svg>
+        </a>
+        <a class="pat-hero__index-item" href="#weidu" data-pat-jump="weidu">
+          <span class="pat-hero__index-no">03</span>
+          <span class="pat-hero__index-body"><span class="pat-hero__index-name">唯度 · 品牌提案</span><span class="pat-hero__index-en">WEIDU / BRAND PROPOSAL</span></span>
+          <svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-arrow-right"></use></svg>
+        </a>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ========================================================== SCENES -->
+  <section class="pat-scenes" id="scenes" aria-label="造物场景">
+    <h2 class="lj-sr-only">三组唯度造物场景</h2>
+    <div class="site-container">
+      <div class="pat-switcher" role="tablist" aria-label="切换造物场景">
+        <button class="pat-switch is-active" type="button" role="tab" id="pat-tab-guanlan" aria-selected="true" aria-controls="pat-scene-guanlan" data-pat-scene="guanlan" tabindex="0">
+          <span class="pat-switch__no">01</span>
+          <span class="pat-switch__body"><span class="pat-switch__name">观澜 <i>·</i> 潮汐观测台</span><span class="pat-switch__en">TIDE OBSERVATORY</span></span>
+          <span class="pat-switch__tag">数据台</span>
+        </button>
+        <button class="pat-switch" type="button" role="tab" id="pat-tab-junwu" aria-selected="false" aria-controls="pat-scene-junwu" data-pat-scene="junwu" tabindex="-1">
+          <span class="pat-switch__no">02</span>
+          <span class="pat-switch__body"><span class="pat-switch__name">钧物 <i>·</i> 窑器选物</span><span class="pat-switch__en">JUNWU / KILN OBJECTS</span></span>
+          <span class="pat-switch__tag">选物铺</span>
+        </button>
+        <button class="pat-switch" type="button" role="tab" id="pat-tab-weidu" aria-selected="false" aria-controls="pat-scene-weidu" data-pat-scene="weidu" tabindex="-1">
+          <span class="pat-switch__no">03</span>
+          <span class="pat-switch__body"><span class="pat-switch__name">唯度 <i>·</i> 品牌提案</span><span class="pat-switch__en">WEIDU / BRAND PROPOSAL</span></span>
+          <span class="pat-switch__tag">提案</span>
+        </button>
+      </div>
+      <p class="pat-scenes__hint"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-info"></use></svg> 三组造物皆为真实组件与真实交互。场景画布自带固定明度（观澜 · 玄澜 / 钧物 · 素绢 / 唯度 · 玄澜），整页外壳仍随右上角主题切换。</p>
+      <p class="lj-sr-only" aria-live="polite" data-pat-live>当前场景：01 观澜 · 潮汐观测台</p>
+
+      <div class="pat-panels">
+        <!-- ================================================= SCENE 01 观澜 -->
+        <section class="pat-scene is-active" id="pat-scene-guanlan" role="tabpanel" aria-labelledby="pat-tab-guanlan" data-pat-panel="guanlan">
+          <div class="pat-frame">
+            <div class="pat-frame__bar">
+              <div class="pat-frame__bar-left">
+                <span class="pat-frame__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="pat-frame__url"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-lock"></use></svg> tide.lanjun.example / 观澜</span>
+              </div>
+              <div class="pat-frame__bar-right">
+                <span class="pat-frame__label">01 / 观澜 · 潮汐观测台</span>
+                <span class="pat-frame__state"><i aria-hidden="true"></i> 实时演示</span>
+              </div>
+            </div>
+            <div class="pat-canvas pat-canvas--tide" data-lj-theme="dark">
+              <div class="pat-tide">
+                <aside class="pat-tide__side">
+                  <div class="pat-tide__brand">
+                    <span class="lj-seal lj-seal--sm" aria-hidden="true">澜</span>
+                    <div><p class="pat-tide__brand-name">观澜</p><p class="pat-tide__brand-sub">TIDE WATCH · 潮汐观测</p></div>
+                  </div>
+                  <nav class="pat-tide__nav" aria-label="观澜视图">
+                    <button class="pat-tide__navlink is-active" type="button" data-tide-goto="tide-overview"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-grid"></use></svg><span>总览<small>OVERVIEW</small></span></button>
+                    <button class="pat-tide__navlink" type="button" data-tide-goto="tide-chart"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-wave"></use></svg><span>潮汐曲线<small>TIDE CURVE</small></span></button>
+                    <button class="pat-tide__navlink" type="button" data-tide-goto="tide-table"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-layers"></use></svg><span>站点读数<small>STATIONS</small></span></button>
+                    <button class="pat-tide__navlink" type="button" data-tide-goto="tide-alert"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-bell"></use></svg><span>潮汐预警<small>ALERTS</small></span><em class="pat-tide__nav-dot" aria-label="2 条提醒">2</em></button>
+                  </nav>
+                  <div class="pat-tide__side-foot">
+                    <div class="pat-tide__station">
+                      <p class="pat-tide__station-label">当前站点 / STATION</p>
+                      <p class="pat-tide__station-name">澜屿站 · 东海</p>
+                      <p class="pat-tide__station-meta">24.6°N · 121.2°E · 水深 18m</p>
+                    </div>
+                    <div class="pat-tide__user">
+                      <span class="lj-avatar lj-avatar--sm" aria-hidden="true">林<span class="lj-avatar__status is-online"></span></span>
+                      <div><p class="pat-tide__user-name">林知澜</p><p class="pat-tide__user-role">值班观测员 · 夜班</p></div>
+                    </div>
+                  </div>
+                </aside>
+                <div class="pat-tide__main">
+                  <header class="pat-tide__top" id="tide-overview">
+                    <div>
+                      <p class="pat-tide__crumb"><span>观测台</span><i>/</i><span>总览</span><i>/</i><span>澜屿站</span></p>
+                      <h3 class="pat-tide__title">潮汐总览 <span>OVERVIEW</span></h3>
+                    </div>
+                    <div class="pat-tide__top-actions">
+                      <span class="pat-tide__sync"><i aria-hidden="true"></i>实时同步 <span data-tide-sync>23:10</span></span>
+                      <button class="lj-btn lj-btn--outline lj-btn--sm pat-tide__refresh" type="button" data-tide-refresh><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-refresh"></use></svg> 刷新</button>
+                      <button class="lj-btn lj-btn--primary lj-btn--sm" type="button" data-tide-brief><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-download"></use></svg> 导出简报</button>
+                    </div>
+                  </header>
+
+                  <div class="pat-tide__kpis">
+                    <div class="lj-card pat-tide__kpi">
+                      <div class="lj-stat">
+                        <span class="lj-stat__label">当前潮位 / NOW</span>
+                        <span class="lj-stat__value"><span data-tide-kpi="now">3.42</span><small>m</small></span>
+                        <span class="lj-stat__delta is-up"><span data-tide-delta="now">+0.18 m</span> <span class="pat-tide__delta-note" data-tide-note="now">较一小时前</span></span>
+                        <span class="lj-stat__hint">澜屿站 · 23:10 实测</span>
+                      </div>
+                    </div>
+                    <div class="lj-card pat-tide__kpi">
+                      <div class="lj-stat">
+                        <span class="lj-stat__label">区间最高 / PEAK</span>
+                        <span class="lj-stat__value"><span data-tide-kpi="high">4.16</span><small>m</small></span>
+                        <span class="lj-stat__delta is-up"><span data-tide-delta="high">+0.12 m</span> <span class="pat-tide__delta-note" data-tide-note="high">较昨日</span></span>
+                        <span class="lj-stat__hint" data-tide-hint="high">24 小时内 · 04:00 高潮</span>
+                      </div>
+                    </div>
+                    <div class="lj-card pat-tide__kpi">
+                      <div class="lj-stat">
+                        <span class="lj-stat__label">潮差 / RANGE</span>
+                        <span class="lj-stat__value"><span data-tide-kpi="range">1.86</span><small>m</small></span>
+                        <span class="lj-stat__delta is-up"><span data-tide-delta="range">+0.06 m</span> <span class="pat-tide__delta-note" data-tide-note="range">较前一日</span></span>
+                        <span class="lj-stat__hint" data-tide-hint="range">中潮 · 渐强</span>
+                      </div>
+                    </div>
+                    <div class="lj-card pat-tide__kpi">
+                      <div class="lj-stat">
+                        <span class="lj-stat__label">在线观测点 / NODES</span>
+                        <span class="lj-stat__value">24<small>/ 26</small></span>
+                        <span class="lj-stat__delta"><span>2 处维护</span> <span class="pat-tide__delta-note">覆盖 92.3%</span></span>
+                        <span class="lj-stat__hint">全部站点 · 10 分钟回传</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="lj-card pat-tide__chart-card" id="tide-chart">
+                    <div class="pat-tide__chart-head">
+                      <div>
+                        <p class="pat-tide__card-eyebrow">TIDE CURVE / 潮位曲线</p>
+                        <h4 class="pat-tide__card-title">潮位曲线 <span data-tide-range-label>过去 24 小时</span></h4>
+                      </div>
+                      <div class="pat-tide__chart-tools">
+                        <div class="pat-tide__legend" aria-hidden="true"><span><i class="is-solid"></i>实测潮位</span><span><i class="is-dash"></i>天文潮位</span></div>
+                        <div class="pat-tide__range" role="group" aria-label="时间范围">
+                          <button class="is-active" type="button" data-tide-range="24h" aria-pressed="true">24H</button>
+                          <button type="button" data-tide-range="72h" aria-pressed="false">72H</button>
+                          <button type="button" data-tide-range="7d" aria-pressed="false">7D</button>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="pat-tide__chart-scroll">
+                      <svg class="pat-tide__chart" viewBox="0 0 760 272" role="img" aria-label="澜屿站潮位曲线" data-tide-chart></svg>
+                    </div>
+                    <div class="pat-tide__chart-foot">
+                      <span><i class="pat-tide__dot pat-tide__dot--high" aria-hidden="true"></i>高潮 <b data-tide-foot="high">4.16 m</b> · <span data-tide-foot="high-time">04:00</span></span>
+                      <span><i class="pat-tide__dot pat-tide__dot--low" aria-hidden="true"></i>低潮 <b data-tide-foot="low">2.30 m</b> · <span data-tide-foot="low-time">12:00</span></span>
+                      <span class="pat-tide__chart-note">演示数据 · 仅供界面演示</span>
+                    </div>
+                  </div>
+
+                  <div class="pat-tide__notice">
+                    <div class="lj-card pat-tide__alertcard" id="tide-alert">
+                      <p class="pat-tide__card-eyebrow">潮汐预警 / ALERT</p>
+                      <div class="lj-alert lj-alert--warning pat-tide__alert" role="status">
+                        <span class="lj-alert__icon" aria-hidden="true"><svg class="lj-icon"><use href="/assets/icons.svg#i-alert-triangle"></use></svg></span>
+                        <div class="lj-alert__content">
+                          <p class="lj-alert__title">天文大潮提醒 · 蓝色预警</p>
+                          <p class="lj-alert__text">今夜 23:40 至次日 04:10 为高潮位窗口，澜屿站东堤与听潮角栈道建议加强巡测；望舒湾维持关注。</p>
+                        </div>
+                        <button class="lj-alert__close" type="button" data-lj-dismiss aria-label="关闭预警"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-x"></use></svg></button>
+                      </div>
+                      <dl class="pat-tide__alert-meta">
+                        <div><dt>预警等级</dt><dd><span class="lj-badge lj-badge--warning lj-badge--dot">蓝色 · 关注</span></dd></div>
+                        <div><dt>影响时段</dt><dd><span class="pat-tide__mono">23:40 — 04:10</span></dd></div>
+                        <div><dt>涉及站点</dt><dd>澜屿站 / 听潮角 / 望舒湾</dd></div>
+                      </dl>
+                    </div>
+                    <div class="lj-card pat-tide__timelinecard">
+                      <div class="pat-tide__timeline-head"><p class="pat-tide__card-eyebrow">今夜潮汐节点 / TIDE WINDOW</p><span class="pat-tide__mono">12.24 — 12.25</span></div>
+                      <ol class="lj-timeline pat-tide__timeline">
+                        <li class="lj-timeline__item is-active"><span class="lj-timeline__dot" aria-hidden="true"></span><span class="lj-timeline__time">23:40 · HIGH TIDE</span><span class="lj-timeline__title">天文大潮 · 4.16 m</span><p class="lj-timeline__text">澜屿站东堤进入高潮位窗口，请加强巡测并留意浪涌。</p></li>
+                        <li class="lj-timeline__item"><span class="lj-timeline__dot" aria-hidden="true"></span><span class="lj-timeline__time">01:20 · SLACK</span><span class="lj-timeline__title">转流窗口 · 3.24 m</span><p class="lj-timeline__text">潮势短暂平缓，适合校核各站传感器读数。</p></li>
+                        <li class="lj-timeline__item"><span class="lj-timeline__dot" aria-hidden="true"></span><span class="lj-timeline__time">03:40 · SECOND HIGH</span><span class="lj-timeline__title">次高潮 · 3.98 m</span><p class="lj-timeline__text">听潮角栈道留意越浪，必要时暂时封闭临水段。</p></li>
+                        <li class="lj-timeline__item"><span class="lj-timeline__dot" aria-hidden="true"></span><span class="lj-timeline__time">05:10 · EBB</span><span class="lj-timeline__title">退潮 · 2.30 m</span><p class="lj-timeline__text">潮位回落至低潮位，夜班巡测告一段落。</p></li>
+                      </ol>
+                    </div>
+                  </div>
+
+                  <div class="lj-card pat-tide__table-card" id="tide-table">
+                    <div class="pat-tide__table-head">
+                      <div>
+                        <p class="pat-tide__card-eyebrow">STATION READINGS / 站点读数</p>
+                        <h4 class="pat-tide__card-title">站点潮位 <span>6 站 · 23:10 更新</span></h4>
+                      </div>
+                      <div class="pat-tide__filters" role="group" aria-label="按状态筛选站点">
+                        <button class="is-active" type="button" data-tide-filter="all" aria-pressed="true">全部 <span>6</span></button>
+                        <button type="button" data-tide-filter="ok" aria-pressed="false">正常 <span>3</span></button>
+                        <button type="button" data-tide-filter="watch" aria-pressed="false">关注 <span>1</span></button>
+                        <button type="button" data-tide-filter="off" aria-pressed="false">维护 <span>2</span></button>
+                      </div>
+                    </div>
+                    <div class="lj-table-wrap pat-tide__table-wrap">
+                      <table class="lj-table lj-table--hover pat-tide__table">
+                        <thead><tr><th scope="col">站点</th><th scope="col">海域</th><th scope="col" class="lj-num">潮位 (m)</th><th scope="col" class="lj-num">潮差 (m)</th><th scope="col">风向 / 风力</th><th scope="col">状态</th></tr></thead>
+                        <tbody data-tide-rows>
+                          <tr data-status="ok"><td><span class="pat-tide__station-cell"><strong>澜屿站</strong><small>ST-01 · 本站</small></span></td><td>东海</td><td class="lj-num">3.42</td><td class="lj-num">1.86</td><td>东北风 3 级</td><td><span class="lj-badge lj-badge--success lj-badge--dot">正常</span></td></tr>
+                          <tr data-status="ok"><td><span class="pat-tide__station-cell"><strong>听潮角</strong><small>ST-02</small></span></td><td>东海</td><td class="lj-num">3.18</td><td class="lj-num">1.72</td><td>东北风 4 级</td><td><span class="lj-badge lj-badge--success lj-badge--dot">正常</span></td></tr>
+                          <tr data-status="watch"><td><span class="pat-tide__station-cell"><strong>望舒湾</strong><small>ST-03</small></span></td><td>南海</td><td class="lj-num">2.86</td><td class="lj-num">1.44</td><td>东风 2 级</td><td><span class="lj-badge lj-badge--warning lj-badge--dot">关注</span></td></tr>
+                          <tr data-status="ok"><td><span class="pat-tide__station-cell"><strong>归帆港</strong><small>ST-04</small></span></td><td>黄海</td><td class="lj-num">3.64</td><td class="lj-num">2.02</td><td>北风 4 级</td><td><span class="lj-badge lj-badge--success lj-badge--dot">正常</span></td></tr>
+                          <tr data-status="off"><td><span class="pat-tide__station-cell"><strong>栖霞滩</strong><small>ST-05</small></span></td><td>渤海</td><td class="lj-num">2.41</td><td class="lj-num">1.18</td><td>西北风 3 级</td><td><span class="lj-badge lj-badge--neutral lj-badge--dot">维护</span></td></tr>
+                          <tr data-status="off"><td><span class="pat-tide__station-cell"><strong>云栖码头</strong><small>ST-06</small></span></td><td>东海</td><td class="lj-num">3.05</td><td class="lj-num">1.60</td><td>东北风 3 级</td><td><span class="lj-badge lj-badge--neutral lj-badge--dot">维护</span></td></tr>
+                        </tbody>
+                      </table>
+                    </div>
+                    <div class="pat-tide__table-foot"><span data-tide-count>显示 6 / 6 站</span><span>数据每 10 分钟回传 · 演示数据不用于实际航行</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="pat-scene__foot">
+            <div class="pat-scene__foot-copy">
+              <p class="pat-scene__foot-kicker">场景 01 / DATA CONSOLE</p>
+              <p class="pat-scene__foot-text">观澜是一间潮汐观测站的夜间总览：四张 KPI 卡压住阵脚，SVG 潮位曲线随 24H / 72H / 7D 切换重绘，站点表可按状态筛选，预警与时间线提醒着「衡」的分量。</p>
+              <div class="pat-scene__chips"><span class="lj-tag lj-tag--outline">lj-card</span><span class="lj-tag lj-tag--outline">lj-stat</span><span class="lj-tag lj-tag--outline">lj-table</span><span class="lj-tag lj-tag--outline">lj-timeline</span><span class="lj-tag lj-tag--outline">lj-alert</span><span class="lj-tag lj-tag--outline">lj-badge</span><span class="lj-tag lj-tag--outline">lj-tabs / SVG 图表</span></div>
+            </div>
+            <button class="pat-scene__next" type="button" data-pat-next="junwu"><span><small>下一造物 / NEXT</small><b>02 · 钧物 · 窑器选物</b></span><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-arrow-right"></use></svg></button>
+          </div>
+        </section>
+
+        <!-- ================================================= SCENE 02 钧物 -->
+        <section class="pat-scene" id="pat-scene-junwu" role="tabpanel" aria-labelledby="pat-tab-junwu" data-pat-panel="junwu" hidden>
+          <div class="pat-frame">
+            <div class="pat-frame__bar">
+              <div class="pat-frame__bar-left">
+                <span class="pat-frame__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="pat-frame__url"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-lock"></use></svg> junwu.lanjun.example / 第 07 窑</span>
+              </div>
+              <div class="pat-frame__bar-right">
+                <span class="pat-frame__label">02 / 钧物 · 窑器选物</span>
+                <span class="pat-frame__state"><i aria-hidden="true"></i> 第 07 窑 · 在售</span>
+              </div>
+            </div>
+            <div class="pat-canvas pat-canvas--shop" data-lj-theme="light">
+              <div class="pat-shop" data-shop data-shop-glaze="celadon">
+                <header class="pat-shop__nav">
+                  <div class="pat-shop__brand">
+                    <span class="lj-seal lj-seal--sm" aria-hidden="true">钧</span>
+                    <div><p class="pat-shop__brand-name">钧物</p><p class="pat-shop__brand-sub">JUNWU · 窑器选物</p></div>
+                  </div>
+                  <nav class="pat-shop__navlinks" aria-label="钧物导航">
+                    <button class="pat-shop__navlink is-active" type="button" data-shop-goto="top">本季选物</button>
+                    <button class="pat-shop__navlink" type="button" data-shop-goto="kiln">窑变志</button>
+                    <button class="pat-shop__navlink" type="button" data-shop-goto="care">养护</button>
+                  </nav>
+                  <div class="pat-shop__nav-actions">
+                    <span class="pat-shop__season">第 07 窑 · 冬</span>
+                    <button class="pat-shop__bag" type="button" data-shop-bag aria-label="查看购物袋">
+                      <svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-cart"></use></svg>
+                      <span class="pat-shop__bag-text">购物袋</span>
+                      <b class="pat-shop__bag-count" data-shop-bag-count>0</b>
+                    </button>
+                  </div>
+                </header>
+
+                <div class="pat-shop__hero" id="junwu-top">
+                  <div class="pat-shop__visual">
+                    <span class="pat-shop__halo" aria-hidden="true"></span>
+                    <span class="pat-shop__visual-word" aria-hidden="true">窑变</span>
+                    <span class="pat-shop__visual-vertical" aria-hidden="true">入窑一色 · 出窑万彩</span>
+                    <div class="pat-shop__vasewrap">
+                      <svg class="pat-shop__vase" viewBox="0 0 360 480" role="img" aria-label="玉壶春瓶 · 釉色器型示意">
+                        <defs>
+                          <linearGradient id="patVaseBody" x1="18%" y1="6%" x2="84%" y2="96%">
+                            <stop offset="0%" class="pat-vase-stop pat-vase-stop--1"></stop>
+                            <stop offset="46%" class="pat-vase-stop pat-vase-stop--2"></stop>
+                            <stop offset="100%" class="pat-vase-stop pat-vase-stop--3"></stop>
+                          </linearGradient>
+                          <linearGradient id="patVasePool" x1="0%" y1="0%" x2="60%" y2="100%">
+                            <stop offset="0%" style="stop-color: var(--lj-paper-50); stop-opacity: .5"></stop>
+                            <stop offset="100%" style="stop-color: var(--lj-paper-50); stop-opacity: 0"></stop>
+                          </linearGradient>
+                        </defs>
+                        <circle class="pat-shop__ring" cx="180" cy="226" r="166"></circle>
+                        <circle class="pat-shop__ring pat-shop__ring--soft" cx="180" cy="226" r="148"></circle>
+                        <ellipse cx="180" cy="450" rx="94" ry="13" fill="var(--lj-ink-900)" opacity=".16"></ellipse>
+                        <ellipse cx="180" cy="448" rx="64" ry="8" fill="var(--lj-ink-900)" opacity=".2"></ellipse>
+                        <path d="M146 56 C150 76 157 90 161 104 C151 130 112 158 100 208 C86 268 104 330 140 370 C150 382 153 394 151 406 L132 432 L228 432 L209 406 C207 394 210 382 220 370 C256 330 274 268 260 208 C248 158 209 130 199 104 C203 90 210 76 214 56 Z" fill="url(#patVaseBody)"></path>
+                        <path d="M146 56 C150 76 157 90 161 104 C151 130 112 158 100 208 C86 268 104 330 140 370 C150 382 153 394 151 406 L132 432 L228 432 L209 406 C207 394 210 382 220 370 C256 330 274 268 260 208 C248 158 209 130 199 104 C203 90 210 76 214 56 Z" fill="none" class="pat-shop__vase-line"></path>
+                        <ellipse cx="180" cy="55" rx="35" ry="8.5" fill="var(--lj-ink-900)" opacity=".55"></ellipse>
+                        <ellipse cx="180" cy="54" rx="36" ry="8" fill="none" stroke="var(--lj-paper-50)" stroke-opacity=".55" stroke-width="1.5"></ellipse>
+                        <path d="M126 210 C110 260 118 316 148 358" fill="none" stroke="url(#patVasePool)" stroke-width="6" stroke-linecap="round"></path>
+                        <path d="M146 96 C153 112 156 128 151 148" fill="none" stroke="var(--lj-paper-50)" stroke-opacity=".38" stroke-width="3" stroke-linecap="round"></path>
+                        <path d="M234 214 C252 260 246 318 216 360" fill="none" stroke="var(--lj-ink-900)" stroke-opacity=".2" stroke-width="8" stroke-linecap="round"></path>
+                        <path d="M140 420 C162 429 198 429 220 420" fill="none" stroke="var(--lj-paper-50)" stroke-opacity=".36" stroke-width="2" stroke-linecap="round"></path>
+                        <path d="M136 431 C160 437 200 437 224 431" fill="none" stroke="var(--lj-ink-900)" stroke-opacity=".24" stroke-width="3" stroke-linecap="round"></path>
+                        <path d="M170 64 C166 82 164 92 167 104" fill="none" stroke="var(--lj-copper-500)" stroke-opacity=".5" stroke-width="2.4" stroke-linecap="round"></path>
+                        <g fill="none" class="pat-shop__crackle" stroke-width="1.15" stroke-linecap="round">
+                          <path d="M150 168 L168 190 L158 214 L174 236"></path>
+                          <path d="M206 160 L190 182 L200 204 L184 226"></path>
+                          <path d="M128 250 L148 268 L140 292 L158 308"></path>
+                          <path d="M228 256 L210 278 L220 300 L204 318"></path>
+                          <path d="M158 326 L180 340 L172 362"></path>
+                          <path d="M210 330 L194 352 L200 372"></path>
+                          <path d="M172 128 L184 146 L176 162"></path>
+                        </g>
+                        <g transform="translate(202 288) rotate(-6)">
+                          <rect x="0" y="0" width="26" height="26" rx="4" fill="var(--lj-cinnabar-500)"></rect>
+                          <rect x="2.4" y="2.4" width="21.2" height="21.2" rx="2.4" fill="none" stroke="var(--lj-paper-50)" stroke-opacity=".55" stroke-width="1"></rect>
+                          <text x="13" y="18.4" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" font-size="14" font-weight="600" fill="var(--lj-paper-50)">钧</text>
+                        </g>
+                      </svg>
+                    </div>
+                    <div class="pat-shop__visual-cap"><span>第 07 窑 · 主器</span><span class="pat-shop__visual-rule" aria-hidden="true"></span><span>玉壶春瓶 · 手拉坯</span></div>
+                    <span class="lj-seal pat-shop__seal" aria-hidden="true">钧</span>
+                  </div>
+
+                  <div class="pat-shop__info">
+                    <p class="lj-eyebrow">第 07 窑 · 本季主器 / KILN NO. 07</p>
+                    <h3 class="pat-shop__title"><span data-shop-glaze-name>天青</span>釉 · 玉壶春瓶</h3>
+                    <p class="pat-shop__sub">以釉为骨，以火为脉；一器一窑，窑变无双。</p>
+                    <div class="pat-shop__rating">
+                      <span class="pat-shop__stars" aria-hidden="true">★★★★★</span>
+                      <span class="pat-shop__rating-val">4.9</span>
+                      <span class="pat-shop__rating-note">128 条窑友评</span>
+                      <span class="lj-badge lj-badge--accent">本窑仅 12 件</span>
+                    </div>
+                    <div class="pat-shop__tags"><span class="lj-tag lj-tag--primary">手拉坯</span><span class="lj-tag lj-tag--outline">1280°C 还原焰</span><span class="lj-tag lj-tag--outline">一器一窑</span></div>
+                    <p class="pat-shop__desc">器型取玉壶春之颈腹：撇口、细颈、垂腹、圈足。釉面随窑火自然流淌，开片如冰裂，边沿泛出一线钧铜；每件底部钤「钧物」朱印与窑号，附手写窑变档案卡。</p>
+                    <div class="pat-shop__price-row">
+                      <p class="pat-shop__price"><span class="pat-shop__price-cur">¥</span><span data-shop-price>2,680</span></p>
+                      <span class="pat-shop__price-note">含礼盒、养护册与保价配送</span>
+                    </div>
+                    <div class="pat-shop__option" role="group" aria-label="釉色选择">
+                      <div class="pat-shop__option-head"><span class="pat-shop__option-label">釉色 / GLAZE</span><span class="pat-shop__option-val" data-shop-glaze-label>天青 · 雨过天青</span></div>
+                      <div class="pat-shop__swatches">
+                        <button class="pat-shop__swatch pat-shop__swatch--qinglan" type="button" data-shop-glaze="qinglan" aria-pressed="false" aria-label="青岚釉"><span class="pat-shop__swatch-orb" aria-hidden="true"></span>青岚</button>
+                        <button class="pat-shop__swatch pat-shop__swatch--juncopper" type="button" data-shop-glaze="juncopper" aria-pressed="false" aria-label="钧铜釉"><span class="pat-shop__swatch-orb" aria-hidden="true"></span>钧铜</button>
+                        <button class="pat-shop__swatch pat-shop__swatch--cinnabar" type="button" data-shop-glaze="cinnabar" aria-pressed="false" aria-label="朱砂釉"><span class="pat-shop__swatch-orb" aria-hidden="true"></span>朱砂</button>
+                        <button class="pat-shop__swatch pat-shop__swatch--plum" type="button" data-shop-glaze="plum" aria-pressed="false" aria-label="窑紫釉"><span class="pat-shop__swatch-orb" aria-hidden="true"></span>窑紫</button>
+                        <button class="pat-shop__swatch pat-shop__swatch--celadon is-active" type="button" data-shop-glaze="celadon" aria-pressed="true" aria-label="天青釉"><span class="pat-shop__swatch-orb" aria-hidden="true"></span>天青</button>
+                      </div>
+                    </div>
+                    <div class="pat-shop__option" role="group" aria-label="规格选择">
+                      <div class="pat-shop__option-head"><span class="pat-shop__option-label">规格 / SIZE</span><span class="pat-shop__option-val" data-shop-spec-label>标准器 · 高 28cm</span></div>
+                      <div class="pat-shop__specs">
+                        <button class="pat-shop__spec is-active" type="button" data-shop-spec="standard" aria-pressed="true">标准器 <small>高 28cm</small></button>
+                        <button class="pat-shop__spec" type="button" data-shop-spec="small" aria-pressed="false">小器 <small>高 20cm</small></button>
+                        <button class="pat-shop__spec" type="button" data-shop-spec="gift" aria-pressed="false">礼盒装 <small>附茶席</small></button>
+                      </div>
+                    </div>
+                    <div class="pat-shop__buy">
+                      <div class="pat-shop__qty" role="group" aria-label="数量">
+                        <button class="lj-btn lj-btn--outline lj-btn--icon lj-btn--sm pat-shop__qty-btn" type="button" data-shop-qty="-1" aria-label="减少数量"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-minus"></use></svg></button>
+                        <output class="pat-shop__qty-val" data-shop-qty-val aria-live="polite">1</output>
+                        <button class="lj-btn lj-btn--outline lj-btn--icon lj-btn--sm pat-shop__qty-btn" type="button" data-shop-qty="1" aria-label="增加数量"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-plus"></use></svg></button>
+                      </div>
+                      <button class="lj-btn lj-btn--primary lj-btn--lg pat-shop__add" type="button" data-shop-add><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-cart"></use></svg><span>加入购物袋</span><span class="pat-shop__add-price">· ¥<span data-shop-total>2,680</span></span></button>
+                      <button class="lj-btn lj-btn--outline lj-btn--icon lj-btn--lg pat-shop__fav" type="button" data-shop-fav aria-pressed="false" aria-label="收藏此器"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-heart"></use></svg></button>
+                    </div>
+                    <div class="pat-shop__favnote"><span data-shop-fav-note>128 人已收藏</span><span class="pat-shop__favnote-sep" aria-hidden="true"></span><span>7 日鉴赏期 · 保价配送</span></div>
+                    <ul class="pat-shop__promise">
+                      <li><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-shield"></use></svg>保价配送 · 破损包赔</li>
+                      <li><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-check-circle"></use></svg>7 日鉴赏期</li>
+                      <li><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-box"></use></svg>每器附窑变档案卡</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="pat-shop__details" id="junwu-details">
+                  <div class="lj-tabs pat-shop__tabs" data-lj-tabs>
+                    <div class="lj-tabs__list" role="tablist" aria-label="器物详情">
+                      <button class="lj-tabs__tab is-active" type="button" role="tab" data-lj-tab="story" aria-selected="true">器物志</button>
+                      <button class="lj-tabs__tab" type="button" role="tab" data-lj-tab="kiln" aria-selected="false" tabindex="-1">窑变说明</button>
+                      <button class="lj-tabs__tab" type="button" role="tab" data-lj-tab="care" aria-selected="false" tabindex="-1">养护与配送</button>
+                    </div>
+                    <div class="lj-tabs__panel is-active" role="tabpanel" data-lj-panel="story">
+                      <div class="pat-shop__story">
+                        <div class="pat-shop__story-main">
+                          <p class="lj-eyebrow">器物志 · THE VESSEL</p>
+                          <h4 class="pat-shop__story-title">一瓶收尽雨后山色</h4>
+                          <p>玉壶春瓶的轮廓自宋代而来：撇口如承露，细颈如引泉，垂腹饱满，圈足收束。器形不喧哗，却把一整片雨后的山色收进釉里；注入清水，釉面便随天光一同呼吸。</p>
+                          <p>第 07 窑共出 12 件，釉色各有其命：青岚沉静、钧铜温厚、朱砂点睛、窑紫幽微、天青疏朗；同一窑火里，铜红与铁青各自分相，出窑之前无人知晓最终的色泽。本器为其中第 3 件，附手写窑变档案卡。</p>
+                        </div>
+                        <dl class="pat-shop__specs-list">
+                          <div><dt>尺寸</dt><dd data-shop-size>高 28cm · 腹径 15cm · 口径 8cm</dd></div>
+                          <div><dt>胎质</dt><dd>禹州高岭土 · 手拉坯</dd></div>
+                          <div><dt>釉料</dt><dd data-shop-material>天青釉 · 长石 / 石英 / 草木灰 / 铜铁发色</dd></div>
+                          <div><dt>烧成</dt><dd>1280°C · 还原焰 · 14 小时</dd></div>
+                          <div><dt>产地</dt><dd>河南禹州 · 神垕 · 钧物窑</dd></div>
+                          <div><dt>窑号</dt><dd>J-07-03 / 12</dd></div>
+                        </dl>
+                      </div>
+                    </div>
+                    <div class="lj-tabs__panel" role="tabpanel" data-lj-panel="kiln" hidden>
+                      <div class="pat-shop__kiln">
+                        <blockquote class="lj-quote pat-shop__quote"><p>入窑一色，出窑万彩。我们只约定气质，不承诺一模一样的结局。</p><cite class="lj-quote__cite">钧物窑 · 第 07 窑手记</cite></blockquote>
+                        <div class="pat-shop__kiln-notes">
+                          <div><span class="pat-shop__kiln-no">01</span><h5>开片</h5><p>釉与胎的收缩率不同，在冷却时自然裂出细密纹路；开片是时间的笔迹，随茶汤与光线渐渐生色。</p></div>
+                          <div><span class="pat-shop__kiln-no">02</span><h5>流釉</h5><p>高温下釉料沿器壁缓缓流动，积于腹底与边沿；流釉的走向由火候与摆放决定，无法复刻。</p></div>
+                          <div><span class="pat-shop__kiln-no">03</span><h5>窑变</h5><p>同一窑中，位置与气氛的细微差别让铜红、铁青各自分相；出窑之前，无人知晓最终的色泽。</p></div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="lj-tabs__panel" role="tabpanel" data-lj-panel="care" hidden>
+                      <div class="pat-shop__care">
+                        <div><h5>养护 / CARE</h5><ul><li>首次使用前以温水冲洗，无需浸泡。</li><li>避免骤冷骤热；请勿放入微波炉与洗碗机。</li><li>开片会随使用渐深，属正常窑变之美。</li></ul></div>
+                        <div><h5>配送 / DELIVERY</h5><ul><li>保价配送，72 小时内发出。</li><li>每件器物独立包装，附礼盒与养护册。</li><li>破损包赔：签收 48 小时内可申请。</li></ul></div>
+                        <div><h5>鉴赏期 / RETURNS</h5><ul><li>签收之日起 7 日内可申请鉴赏期退换。</li><li>定制礼盒与已使用器物除外。</li><li>窑变差异不作为质量问题，请以实物为准。</li></ul></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="pat-shop__rec">
+                  <div class="pat-shop__rec-head">
+                    <div><p class="lj-eyebrow">同窑推荐 / FROM THE SAME KILN</p><h4 class="pat-shop__rec-title">一窑之器，各生其色</h4></div>
+                    <button class="pat-shop__rec-link" type="button" data-shop-toast="第 07 窑共 12 件器物，已全部上架；更多器物将于第 08 窑开窑后呈现。">查看全部 12 件 <svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-arrow-right"></use></svg></button>
+                  </div>
+                  <div class="pat-shop__rec-grid">
+                    <article class="lj-card lj-card--interactive pat-shop__rec-card">
+                      <div class="pat-shop__rec-media pat-shop__rec-media--copper">
+                        <svg viewBox="0 0 220 150" role="img" aria-label="钧铜釉莲瓣茶盏">
+                          <defs><linearGradient id="patCupGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color: var(--lj-copper-200)"></stop><stop offset="55%" style="stop-color: var(--lj-copper-500)"></stop><stop offset="100%" style="stop-color: var(--lj-copper-700)"></stop></linearGradient></defs>
+                          <ellipse cx="110" cy="122" rx="72" ry="9" fill="var(--lj-ink-900)" opacity=".12"></ellipse>
+                          <ellipse cx="110" cy="116" rx="68" ry="10" fill="var(--lj-copper-700)" opacity=".35"></ellipse>
+                          <path d="M56 64 C60 96 80 114 110 116 C140 114 160 96 164 64 Z" fill="url(#patCupGrad)"></path>
+                          <ellipse cx="110" cy="64" rx="54" ry="10" fill="var(--lj-copper-700)"></ellipse>
+                          <ellipse cx="110" cy="62" rx="46" ry="6.5" fill="var(--lj-copper-800)" opacity=".55"></ellipse>
+                          <path d="M72 78 C76 94 86 104 100 110" fill="none" stroke="var(--lj-paper-50)" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"></path>
+                          <path d="M148 80 C142 94 134 104 124 110" fill="none" stroke="var(--lj-ink-900)" stroke-opacity=".22" stroke-width="4" stroke-linecap="round"></path>
+                        </svg>
+                      </div>
+                      <p class="pat-shop__rec-eyebrow">第 07 窑 · 茶事</p>
+                      <h5 class="pat-shop__rec-name">钧铜釉 · 莲瓣茶盏</h5>
+                      <div class="pat-shop__rec-foot"><span class="pat-shop__rec-price">¥680</span><button class="pat-shop__rec-add" type="button" data-shop-rec-add="钧铜釉 · 莲瓣茶盏" data-shop-rec-price="680" aria-label="将钧铜釉 · 莲瓣茶盏加入购物袋"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-plus"></use></svg></button></div>
+                    </article>
+                    <article class="lj-card lj-card--interactive pat-shop__rec-card">
+                      <div class="pat-shop__rec-media pat-shop__rec-media--plum">
+                        <svg viewBox="0 0 220 150" role="img" aria-label="窑紫釉三足香炉">
+                          <defs><linearGradient id="patCenserGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color: var(--lj-plum-300)"></stop><stop offset="55%" style="stop-color: var(--lj-plum-500)"></stop><stop offset="100%" style="stop-color: var(--lj-plum-700)"></stop></linearGradient></defs>
+                          <ellipse cx="110" cy="126" rx="58" ry="8" fill="var(--lj-ink-900)" opacity=".12"></ellipse>
+                          <path d="M86 124 L86 138 M110 126 L110 142 M134 124 L134 138" stroke="var(--lj-plum-700)" stroke-width="7" stroke-linecap="round"></path>
+                          <path d="M64 80 C64 108 84 128 110 128 C136 128 156 108 156 80 Z" fill="url(#patCenserGrad)"></path>
+                          <ellipse cx="110" cy="80" rx="46" ry="9" fill="var(--lj-plum-700)"></ellipse>
+                          <ellipse cx="110" cy="78" rx="38" ry="6" fill="var(--lj-plum-700)" opacity=".6"></ellipse>
+                          <path d="M68 82 C54 82 46 92 48 102" fill="none" stroke="var(--lj-plum-600)" stroke-width="5" stroke-linecap="round"></path>
+                          <path d="M152 82 C166 82 174 92 172 102" fill="none" stroke="var(--lj-plum-600)" stroke-width="5" stroke-linecap="round"></path>
+                          <path d="M100 64 C96 54 104 48 102 38 C100 32 104 28 108 24" fill="none" stroke="var(--lj-copper-400)" stroke-opacity=".6" stroke-width="2" stroke-linecap="round"></path>
+                          <path d="M118 62 C114 52 122 46 120 38" fill="none" stroke="var(--lj-copper-400)" stroke-opacity=".45" stroke-width="2" stroke-linecap="round"></path>
+                          <path d="M82 98 C86 110 94 118 104 122" fill="none" stroke="var(--lj-paper-50)" stroke-opacity=".4" stroke-width="3" stroke-linecap="round"></path>
+                        </svg>
+                      </div>
+                      <p class="pat-shop__rec-eyebrow">第 07 窑 · 香事</p>
+                      <h5 class="pat-shop__rec-name">窑紫釉 · 三足香炉</h5>
+                      <div class="pat-shop__rec-foot"><span class="pat-shop__rec-price">¥1,280</span><button class="pat-shop__rec-add" type="button" data-shop-rec-add="窑紫釉 · 三足香炉" data-shop-rec-price="1280" aria-label="将窑紫釉 · 三足香炉加入购物袋"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-plus"></use></svg></button></div>
+                    </article>
+                    <article class="lj-card lj-card--interactive pat-shop__rec-card">
+                      <div class="pat-shop__rec-media pat-shop__rec-media--jade">
+                        <svg viewBox="0 0 220 150" role="img" aria-label="青岚釉梅瓶">
+                          <defs><linearGradient id="patMeipingGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color: var(--lj-jade-200)"></stop><stop offset="55%" style="stop-color: var(--lj-jade-500)"></stop><stop offset="100%" style="stop-color: var(--lj-jade-700)"></stop></linearGradient></defs>
+                          <ellipse cx="110" cy="134" rx="44" ry="7" fill="var(--lj-ink-900)" opacity=".12"></ellipse>
+                          <path d="M86 36 L90 44 C88 54 84 62 78 72 C62 92 60 116 74 132 L146 132 C160 116 158 92 142 72 C136 62 132 54 130 44 L134 36 Z" fill="url(#patMeipingGrad)"></path>
+                          <ellipse cx="110" cy="36" rx="24" ry="6" fill="var(--lj-jade-700)"></ellipse>
+                          <ellipse cx="110" cy="35" rx="18" ry="4" fill="var(--lj-jade-800)" opacity=".6"></ellipse>
+                          <path d="M82 78 C72 96 74 114 84 126" fill="none" stroke="var(--lj-paper-50)" stroke-opacity=".45" stroke-width="3.5" stroke-linecap="round"></path>
+                          <path d="M138 78 C150 96 146 114 136 126" fill="none" stroke="var(--lj-ink-900)" stroke-opacity=".2" stroke-width="4" stroke-linecap="round"></path>
+                          <path d="M90 58 C98 62 104 70 102 80" fill="none" stroke="var(--lj-copper-400)" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"></path>
+                        </svg>
+                      </div>
+                      <p class="pat-shop__rec-eyebrow">第 07 窑 · 陈设</p>
+                      <h5 class="pat-shop__rec-name">青岚釉 · 梅瓶</h5>
+                      <div class="pat-shop__rec-foot"><span class="pat-shop__rec-price">¥1,980</span><button class="pat-shop__rec-add" type="button" data-shop-rec-add="青岚釉 · 梅瓶" data-shop-rec-price="1980" aria-label="将青岚釉 · 梅瓶加入购物袋"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-plus"></use></svg></button></div>
+                    </article>
+                  </div>
+                </div>
+
+                <footer class="pat-shop__foot">
+                  <div class="pat-shop__foot-brand"><span class="lj-seal lj-seal--sm" aria-hidden="true">钧</span><div><p>钧物 · 一器一窑</p><p>JUNWU · KILN OBJECTS · 第 07 窑</p></div></div>
+                  <p class="pat-shop__foot-note">窑变无双，每件器物略有差异，请以实物为准。本页为唯度造物演示场景。</p>
+                </footer>
+              </div>
+            </div>
+          </div>
+          <div class="pat-scene__foot">
+            <div class="pat-scene__foot-copy">
+              <p class="pat-scene__foot-kicker">场景 02 / EDITORIAL COMMERCE</p>
+              <p class="pat-scene__foot-text">钧物是一间只卖一窑器物的选物铺：釉色、规格、数量都会改变器型与价格，加入购物袋会实时计入袋数，详情与推荐都真实可用；东方材质与编辑式排版，是「澜钧」的落点。</p>
+              <div class="pat-scene__chips"><span class="lj-tag lj-tag--outline">lj-card</span><span class="lj-tag lj-tag--outline">lj-tabs</span><span class="lj-tag lj-tag--outline">lj-btn</span><span class="lj-tag lj-tag--outline">lj-badge</span><span class="lj-tag lj-tag--outline">lj-seal</span><span class="lj-tag lj-tag--outline">lj-quote</span><span class="lj-tag lj-tag--outline">纯 SVG 器型</span></div>
+            </div>
+            <button class="pat-scene__next" type="button" data-pat-next="weidu"><span><small>下一造物 / NEXT</small><b>03 · 唯度 · 品牌提案</b></span><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-arrow-right"></use></svg></button>
+          </div>
+        </section>
+
+        <!-- ================================================= SCENE 03 唯度 -->
+        <section class="pat-scene" id="pat-scene-weidu" role="tabpanel" aria-labelledby="pat-tab-weidu" data-pat-panel="weidu" hidden>
+          <div class="pat-frame">
+            <div class="pat-frame__bar">
+              <div class="pat-frame__bar-left">
+                <span class="pat-frame__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="pat-frame__url"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-lock"></use></svg> lanjun.example / proposal</span>
+              </div>
+              <div class="pat-frame__bar-right">
+                <span class="pat-frame__label">03 / 唯度 · 品牌提案</span>
+                <span class="pat-frame__state"><i aria-hidden="true"></i> TIDAL 1.0</span>
+              </div>
+            </div>
+            <div class="pat-canvas pat-canvas--proposal" data-lj-theme="dark">
+              <div class="pat-proposal">
+                <header class="pat-proposal__top">
+                  <div class="pat-proposal__brand"><span class="lj-seal lj-seal--sm" aria-hidden="true">钧</span><div><p>澜钧·唯度设计</p><p>LANJUN WEIDU DESIGN</p></div></div>
+                  <div class="pat-proposal__top-meta"><span>品牌提案 / BRAND PROPOSAL</span><span class="pat-proposal__top-no">NO. 01 — 2027</span></div>
+                </header>
+
+                <div class="pat-proposal__hero">
+                  <div class="pat-proposal__hero-main">
+                    <p class="lj-eyebrow">潮汐版 · TIDAL 1.0 发布提案</p>
+                    <h3 class="pat-proposal__title">澜钧<span>·</span>唯度<br><span class="pat-proposal__title-en">LANJUN WEIDU</span></h3>
+                    <p class="pat-proposal__tagline">以澜为势，以钧为衡，唯度是从。</p>
+                    <p class="pat-proposal__lead">「澜钧·唯度设计」不是一个形容词的堆叠，而是一套关于“动与衡”的设计度量学。以东方潮汐的流动感为表，以钧瓷与权衡的工艺感为里，用一把 4px 的尺，把每一次留白、每一道圆角、每一抹釉色都收束在同一种秩序中。</p>
+                    <div class="pat-proposal__hero-meta">
+                      <div><span>发布 / DATE</span><b>2027.01.17 · 14:00</b></div>
+                      <div><span>地点 / VENUE</span><b>杭州 · 澜屿艺术中心</b></div>
+                      <div><span>版本 / EDITION</span><b>潮汐版 TIDAL 1.0</b></div>
+                    </div>
+                    <div class="pat-proposal__actions">
+                      <button class="lj-btn lj-btn--primary lj-btn--lg" type="button" data-lj-open="pat-reserve"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-calendar"></use></svg> 预约到场</button>
+                      <a class="lj-btn lj-btn--outline lj-btn--lg" href="mailto:hello@lanjun.example"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-mail"></use></svg> 联系品牌顾问</a>
+                    </div>
+                    <p class="pat-proposal__note"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-info"></use></svg> 现场设 40 席，预约成功后我们会在 3 个工作日内寄出纸质请柬。</p>
+                  </div>
+                  <aside class="pat-proposal__poster" aria-hidden="true">
+                    <div class="pat-proposal__poster-glow"></div>
+                    <div class="pat-proposal__poster-inner">
+                      <span class="pat-proposal__poster-eyebrow">TIDAL 1.0 / 潮汐版</span>
+                      <div class="pat-proposal__poster-ring">
+                        <svg viewBox="0 0 300 300" aria-hidden="true" focusable="false">
+                          <defs><path id="patPosterPath" d="M150,150 m-116,0 a116,116 0 1,1 232,0 a116,116 0 1,1 -232,0"></path></defs>
+                          <circle cx="150" cy="150" r="140" fill="none" stroke="currentColor" stroke-opacity=".22" stroke-width="1"></circle>
+                          <circle cx="150" cy="150" r="126" fill="none" stroke="currentColor" stroke-opacity=".14" stroke-width="1" stroke-dasharray="1 7"></circle>
+                          <text class="pat-proposal__poster-text"><textPath href="#patPosterPath" startOffset="0">以澜为势 · 以钧为衡 · 唯度是从 · 入窑一色 · 出窑万彩 ·</textPath></text>
+                        </svg>
+                        <span class="pat-proposal__poster-seal">唯度</span>
+                      </div>
+                      <div class="pat-proposal__poster-foot"><span>入窑一色</span><span>出窑万彩</span></div>
+                      <span class="pat-proposal__poster-no">NO. 01 / 2027</span>
+                    </div>
+                  </aside>
+                </div>
+
+                <section class="pat-proposal__names" aria-label="名解三则">
+                  <div class="pat-proposal__section-head"><p class="lj-eyebrow">NAME NOTES / 名解三则</p><h4>澜是势，钧是衡，唯度是尺。</h4></div>
+                  <div class="pat-proposal__names-grid">
+                    <article><span class="pat-proposal__name-char" aria-hidden="true">澜</span><div><h5>水之势 <span>FLUID</span></h5><p>澜，大波也。观澜而知势。水无常形，因器而方圆；潮有信期，来去皆有时。界面里的澜，是流体的布局、随视口而生的节奏与有方向的动效。</p></div></article>
+                    <article><span class="pat-proposal__name-char" aria-hidden="true">钧</span><div><h5>衡之重 <span>WEIGHT</span></h5><p>钧，古之重量单位，三十斤为一钧；千钧之重，钧衡之平。钧亦是钧瓷——入窑一色，出窑万彩。界面里的钧，是稳定的栅格、克制的字重与经得起推敲的对比度。</p></div></article>
+                    <article><span class="pat-proposal__name-char" aria-hidden="true">度</span><div><h5>一尺之量 <span>MEASURE</span></h5><p>唯，只；度，量也，亦为维度。唯度，即“只以度为尺”，又谐“维度”。它是 4px 一尺的度量系统，也是色度、明度、圆度、疏密四度可调的自由。</p></div></article>
+                  </div>
+                </section>
+
+                <section class="pat-proposal__specs" aria-label="色彩与字体规范">
+                  <div class="pat-proposal__spec-col">
+                    <p class="lj-eyebrow">色彩 / PALETTE</p>
+                    <h4>五釉二底，一色一气质。</h4>
+                    <div class="pat-proposal__palette">
+                      <div class="pat-proposal__swatch"><span class="pat-proposal__swatch-chip pat-proposal__swatch-chip--qinglan"></span><b>青岚</b><small>#1E5E58 · 主色</small></div>
+                      <div class="pat-proposal__swatch"><span class="pat-proposal__swatch-chip pat-proposal__swatch-chip--copper"></span><b>钧铜</b><small>#BC864A · 辅助</small></div>
+                      <div class="pat-proposal__swatch"><span class="pat-proposal__swatch-chip pat-proposal__swatch-chip--cinnabar"></span><b>朱砂</b><small>#CE5A3F · 点睛</small></div>
+                      <div class="pat-proposal__swatch"><span class="pat-proposal__swatch-chip pat-proposal__swatch-chip--plum"></span><b>窑紫</b><small>#92688C · 窑变</small></div>
+                      <div class="pat-proposal__swatch"><span class="pat-proposal__swatch-chip pat-proposal__swatch-chip--celadon"></span><b>天青</b><small>#6E9E98 · 次级</small></div>
+                      <div class="pat-proposal__swatch"><span class="pat-proposal__swatch-chip pat-proposal__swatch-chip--paper"></span><b>素绢</b><small>#F6F1E7 · 浅底</small></div>
+                      <div class="pat-proposal__swatch"><span class="pat-proposal__swatch-chip pat-proposal__swatch-chip--ink"></span><b>玄澜</b><small>#081416 · 深底</small></div>
+                    </div>
+                  </div>
+                  <div class="pat-proposal__spec-col">
+                    <p class="lj-eyebrow">字体 / TYPOGRAPHY</p>
+                    <h4>宋体为骨，无衬为肉，等宽为铭。</h4>
+                    <div class="pat-proposal__type">
+                      <div class="pat-proposal__type-row"><span class="pat-proposal__type-label">标题 / DISPLAY</span><span class="pat-proposal__type-sample pat-proposal__type-sample--display">澜钧唯度 <i>Fluid Measure</i></span><small>Noto Serif SC · Cormorant Garamond</small></div>
+                      <div class="pat-proposal__type-row"><span class="pat-proposal__type-label">正文 / BODY</span><span class="pat-proposal__type-sample">以澜为势，以钧为衡，唯度是从。One measure for every dimension.</span><small>Noto Sans SC · Manrope · 16 / 1.65</small></div>
+                      <div class="pat-proposal__type-row"><span class="pat-proposal__type-label">铭牌 / MONO</span><span class="pat-proposal__type-sample pat-proposal__type-sample--mono">KILN NO. 07 · 1280°C · TIDAL 1.0</span><small>IBM Plex Mono · 全大写 · 宽字距</small></div>
+                    </div>
+                  </div>
+                </section>
+
+                <section class="pat-proposal__agenda" aria-label="议程与版本">
+                  <div class="pat-proposal__agenda-head">
+                    <div><p class="lj-eyebrow">AGENDA &amp; VERSIONS / 议程与版本</p><h4>一场关于「动与衡」的发布。</h4></div>
+                    <span class="pat-proposal__agenda-mark"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-calendar"></use></svg> 2027.01.17 · 杭州</span>
+                  </div>
+                  <div class="lj-tabs pat-proposal__tabs" data-lj-tabs>
+                    <div class="lj-tabs__list" role="tablist" aria-label="议程与版本">
+                      <button class="lj-tabs__tab is-active" type="button" role="tab" data-lj-tab="agenda" aria-selected="true">发布会议程</button>
+                      <button class="lj-tabs__tab" type="button" role="tab" data-lj-tab="versions" aria-selected="false" tabindex="-1">版本路线</button>
+                    </div>
+                    <div class="lj-tabs__panel is-active" role="tabpanel" data-lj-panel="agenda">
+                      <div class="pat-proposal__agenda-grid">
+                        <ol class="lj-timeline pat-proposal__timeline">
+                          <li class="lj-timeline__item is-active"><span class="lj-timeline__dot" aria-hidden="true"></span><span class="lj-timeline__time">14:00 — 14:30</span><span class="lj-timeline__title">入场 · 签到与试片</span><p class="lj-timeline__text">领取四度试片与窑谱卡，自由观看第 07 窑器物陈列。</p></li>
+                          <li class="lj-timeline__item"><span class="lj-timeline__dot" aria-hidden="true"></span><span class="lj-timeline__time">14:30 — 15:10</span><span class="lj-timeline__title">主题演讲：动与衡</span><p class="lj-timeline__text">从澜、钧、唯度三字出发，讲述「流衡」设计主张与品牌纲领。</p></li>
+                          <li class="lj-timeline__item"><span class="lj-timeline__dot" aria-hidden="true"></span><span class="lj-timeline__time">15:10 — 15:50</span><span class="lj-timeline__title">四度演示：一尺窑变</span><p class="lj-timeline__text">现场演示唯度工坊：一色入窑，四度出窑，实时生成窑谱。</p></li>
+                          <li class="lj-timeline__item"><span class="lj-timeline__dot" aria-hidden="true"></span><span class="lj-timeline__time">15:50 — 16:30</span><span class="lj-timeline__title">对谈：东方的，当代的</span><p class="lj-timeline__text">与器物作者、编辑设计师对谈，如何让传统材质进入当代界面。</p></li>
+                          <li class="lj-timeline__item"><span class="lj-timeline__dot" aria-hidden="true"></span><span class="lj-timeline__time">16:30 — 17:30</span><span class="lj-timeline__title">自由观展与茶席</span><p class="lj-timeline__text">第 07 窑器物自由观展，茶席开放至 17:30。</p></li>
+                        </ol>
+                        <aside class="pat-proposal__agenda-side">
+                          <p class="pat-proposal__agenda-eyebrow">到场须知 / NOTES</p>
+                          <ul class="pat-proposal__agenda-notes">
+                            <li><span>01</span>建议着素色衣物入场，现场设有试片与茶席。</li>
+                            <li><span>02</span>可携带笔记本，现场提供四度试片与窑谱卡。</li>
+                            <li><span>03</span>凭预约确认短信入场，席位保留至 14:20。</li>
+                          </ul>
+                          <button class="lj-btn lj-btn--primary pat-proposal__agenda-cta" type="button" data-lj-open="pat-reserve"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-calendar"></use></svg> 预约本场</button>
+                        </aside>
+                      </div>
+                    </div>
+                    <div class="lj-tabs__panel" role="tabpanel" data-lj-panel="versions" hidden>
+                      <div class="pat-proposal__versions">
+                        <article class="pat-proposal__version is-current">
+                          <div class="pat-proposal__version-head"><span class="lj-badge lj-badge--primary lj-badge--dot">当前版本</span><span class="pat-proposal__version-no">V1.0</span></div>
+                          <h5>潮汐版 <span>TIDAL 1.0</span></h5>
+                          <p>一尺四度 · 5 釉色 / 2 明度 / 0–24° 圆度 / 3 档疏密；40+ 组件与三组造物场景。</p>
+                          <ul><li>品牌纲领与名解</li><li>设计 token 与主题系统</li><li>组件库与文档</li><li>唯度工坊 · 唯度造物</li></ul>
+                        </article>
+                        <article class="pat-proposal__version">
+                          <div class="pat-proposal__version-head"><span class="lj-badge lj-badge--outline">下一版本</span><span class="pat-proposal__version-no">V1.1</span></div>
+                          <h5>观澜版 <span>TIDAL 1.1</span></h5>
+                          <p>深化数据与图表组件，补充暗色数据台与更多造物场景；工坊支持分享窑谱链接。</p>
+                          <ul><li>图表与数据组件增强</li><li>更多行业造物场景</li><li>窑谱分享与配方收藏</li></ul>
+                        </article>
+                        <article class="pat-proposal__version">
+                          <div class="pat-proposal__version-head"><span class="lj-badge lj-badge--outline">展望</span><span class="pat-proposal__version-no">V2.0</span></div>
+                          <h5>入窑版 <span>TIDAL 2.0</span></h5>
+                          <p>设计 token 双向同步、设计工具变量插件与品牌资产库；让四度从样式走进协作流程。</p>
+                          <ul><li>设计工具变量同步</li><li>品牌资产与模板库</li><li>多品牌窑口定制</li></ul>
+                        </article>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+
+                <footer class="pat-proposal__foot">
+                  <div><p class="pat-proposal__foot-title">澜钧·唯度设计 <span>LANJUN WEIDU DESIGN</span></p><p class="pat-proposal__foot-sub">潮汐版 TIDAL 1.0 · 2027.01.17 · 杭州 · 澜屿艺术中心 · 演示场景（虚构活动）</p></div>
+                  <div class="pat-proposal__foot-actions">
+                    <button class="lj-btn lj-btn--primary" type="button" data-lj-open="pat-reserve"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-calendar"></use></svg> 预约到场</button>
+                    <button class="lj-btn lj-btn--ghost" type="button" data-pat-toast="提案全文将随确认函发送至你的邮箱，也可联系 hello@lanjun.example 获取。"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-download"></use></svg> 获取提案全文</button>
+                  </div>
+                </footer>
+              </div>
+            </div>
+          </div>
+          <div class="pat-scene__foot">
+            <div class="pat-scene__foot-copy">
+              <p class="pat-scene__foot-kicker">场景 03 / BRAND PROPOSAL</p>
+              <p class="pat-scene__foot-text">唯度是一份可以直接被「赴约」的品牌提案：大标题、名解三则、五釉二底色板与字体规范，议程与版本可切换；「预约到场」会打开一张真实的预约表单，校验、提交、反馈一应俱全。（演示场景：品牌、活动与场地均为虚构设定。）</p>
+              <div class="pat-scene__chips"><span class="lj-tag lj-tag--outline">lj-card</span><span class="lj-tag lj-tag--outline">lj-tabs</span><span class="lj-tag lj-tag--outline">lj-timeline</span><span class="lj-tag lj-tag--outline">lj-modal</span><span class="lj-tag lj-tag--outline">lj-field</span><span class="lj-tag lj-tag--outline">lj-check</span><span class="lj-tag lj-tag--outline">lj-seal</span></div>
+            </div>
+            <button class="pat-scene__next" type="button" data-pat-next="guanlan"><span><small>回到开头 / BACK TO 01</small><b>01 · 观澜 · 潮汐观测台</b></span><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-arrow-right"></use></svg></button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================== BUILD -->
+  <section class="pat-build" aria-labelledby="pat-build-title">
+    <div class="site-container">
+      <div class="pat-build__card" data-lj-theme="dark" data-reveal>
+        <div class="pat-build__glow" aria-hidden="true"></div>
+        <div class="pat-build__copy">
+          <p class="lj-eyebrow">用唯度搭建 / BUILD WITH WEIDU</p>
+          <h2 class="pat-build__title" id="pat-build-title">三组造物，<br>同一把尺。</h2>
+          <p class="pat-build__text">没有外链图片、没有图表库、没有构建步骤。一份 <code>lanjun.css</code>、一份 <code>lanjun.js</code>，加上 <code>data-lj-theme</code> 与四度 token，就能搭出属于你的界面。</p>
+          <div class="pat-build__steps">
+            <div><span>01</span><b>引入一份样式</b><p>把 lanjun.css 放进页面，或直接引用构建产物。</p></div>
+            <div><span>02</span><b>定明度与釉色</b><p>在 html 或局部容器上设置 data-lj-theme，按需覆盖四度变量。</p></div>
+            <div><span>03</span><b>开始造物</b><p>用 lj- 组件拼出界面，用 data-lj-* 获得真实交互。</p></div>
+          </div>
+          <div class="pat-build__actions">
+            <a class="lj-btn lj-btn--primary lj-btn--lg" href="/playground.html"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-flame"></use></svg> 去工坊调四度</a>
+            <a class="lj-btn lj-btn--outline lj-btn--lg" href="/components.html"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-book"></use></svg> 浏览组件库</a>
+            <a class="pat-build__link" href="/components.html#install">获取样式 <svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-arrow-up-right"></use></svg></a>
+          </div>
+        </div>
+        <div class="pat-build__mark" aria-hidden="true">
+          <span class="pat-build__mark-ring"></span>
+          <span class="pat-build__mark-seal">度</span>
+          <span class="pat-build__mark-no">一尺 · 4px</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <div class="site-footer__brand">
+      <a class="site-brand site-brand--footer" href="/" aria-label="澜钧·唯度设计 首页">
+        <span class="site-brand__seal" aria-hidden="true">钧</span>
+        <span class="site-brand__text">
+          <span class="site-brand__name">澜钧<span class="site-brand__dot">·</span>唯度</span>
+          <span class="site-brand__sub">LANJUN WEIDU DESIGN</span>
+        </span>
+      </a>
+      <p class="site-footer__motto">以澜为势，以钧为衡，唯度是从。</p>
+      <p class="site-footer__en">Fluid in motion. Weight in balance.<br>One measure for every dimension.</p>
+    </div>
+    <div class="site-footer__cols">
+      <div class="site-footer__col">
+        <p class="site-footer__heading">探索 / EXPLORE</p>
+        <a href="/">首页</a>
+        <a href="/components.html">组件库</a>
+        <a href="/patterns.html">造物</a>
+        <a href="/playground.html">唯度工坊</a>
+      </div>
+      <div class="site-footer__col">
+        <p class="site-footer__heading">开始 / START</p>
+        <a href="/components.html#install">快速开始</a>
+        <a href="/components.html#buttons">按钮</a>
+        <a href="/components.html#forms">表单</a>
+        <a href="/components.html#overlays">浮层</a>
+      </div>
+      <div class="site-footer__col">
+        <p class="site-footer__heading">一尺四度 / MEASURE</p>
+        <span class="site-footer__static">一尺 · 4px</span>
+        <span class="site-footer__static">色度 · 青岚</span>
+        <span class="site-footer__static">明度 · 素绢 / 玄澜</span>
+        <span class="site-footer__static">圆度 · 0–24px</span>
+      </div>
+    </div>
+  </div>
+  <div class="site-footer__base">
+    <span>© <span data-year>2026</span> 澜钧·唯度设计 · LANJUN WEIDU DESIGN</span>
+    <span class="site-footer__meta">潮汐版 TIDAL 1.0 · CSS 组件库 · 零依赖</span>
+  </div>
+</footer>
+
+<!-- 预约到场 · 固定玄澜的预约表单 -->
+<div class="lj-overlay pat-reserve" id="pat-reserve" data-lj-overlay data-lj-theme="dark" aria-hidden="true">
+  <div class="lj-modal pat-reserve__modal" role="dialog" aria-modal="true" aria-labelledby="pat-reserve-title">
+    <div class="lj-modal__header">
+      <div>
+        <p class="lj-eyebrow">RESERVE A SEAT / 预约到场</p>
+        <h3 class="lj-modal__title" id="pat-reserve-title">留一个席位，来看窑变。</h3>
+      </div>
+      <button class="lj-modal__close" type="button" data-lj-close aria-label="关闭预约"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-x"></use></svg></button>
+    </div>
+    <div class="lj-modal__body">
+      <p class="pat-reserve__lead">2027.01.17（周日）14:00 · 杭州 · 澜屿艺术中心。现场设 40 席，预约成功后我们会在 3 个工作日内寄出纸质请柬。本页为演示场景：活动、场地与品牌设定均为虚构。</p>
+      <form class="pat-reserve__form" id="pat-reserve-form" data-reserve-form novalidate>
+        <div class="pat-reserve__grid">
+          <div class="lj-field" data-field="name">
+            <label class="lj-label" for="pat-reserve-name">姓名 <span class="lj-label__required">必填</span></label>
+            <input class="lj-input" id="pat-reserve-name" name="name" type="text" placeholder="如何称呼你" autocomplete="name">
+            <p class="lj-error">请留下姓名，方便我们为你留席。</p>
+          </div>
+          <div class="lj-field" data-field="contact">
+            <label class="lj-label" for="pat-reserve-contact">联系方式 <span class="lj-label__required">必填</span></label>
+            <input class="lj-input" id="pat-reserve-contact" name="contact" type="text" placeholder="邮箱或微信号" autocomplete="email">
+            <p class="lj-error">请留下邮箱或微信号，用于发送确认函。</p>
+          </div>
+          <div class="lj-field" data-field="org">
+            <label class="lj-label" for="pat-reserve-org">机构 / 品牌 <span class="lj-label__optional">选填</span></label>
+            <input class="lj-input" id="pat-reserve-org" name="org" type="text" placeholder="你的团队或品牌" autocomplete="organization">
+          </div>
+          <div class="lj-field" data-field="session">
+            <label class="lj-label" for="pat-reserve-session">场次 <span class="lj-label__optional">选填</span></label>
+            <select class="lj-select" id="pat-reserve-session" name="session">
+              <option value="14:00">14:00 · 发布场（主议程）</option>
+              <option value="16:30">16:30 · 观展与茶席</option>
+            </select>
+          </div>
+        </div>
+        <label class="lj-check pat-reserve__check"><input class="lj-check__input" type="checkbox" name="letter" checked><span class="lj-check__control"></span><span class="lj-check__label">同时寄送纸质请柬（需在确认邮件中补充收件地址）</span></label>
+        <p class="pat-reserve__form-error" data-reserve-error hidden><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-alert-triangle"></use></svg> 请先补全姓名与联系方式，再提交预约。</p>
+      </form>
+    </div>
+    <div class="lj-modal__footer">
+      <span class="lj-muted">信息仅用于本次提案预约，不作他用。</span>
+      <button class="lj-btn lj-btn--ghost" type="button" data-lj-close>再想想</button>
+      <button class="lj-btn lj-btn--primary" type="submit" form="pat-reserve-form" data-reserve-submit><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-send"></use></svg> 确认预约</button>
+    </div>
+  </div>
+</div>
+</body>
+</html>

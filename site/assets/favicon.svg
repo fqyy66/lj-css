@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#B8442F"/>
+  <rect x="6" y="6" width="52" height="52" rx="9" fill="none" stroke="#FBF8F1" stroke-opacity=".55" stroke-width="1.5"/>
+  <path d="M13 39c5-7 10-7 15 0s10 7 15 0 8-6 12-2" fill="none" stroke="#FBF8F1" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M13 46c5-6 10-6 15 0s10 6 15 0 8-5 12-2" fill="none" stroke="#FBF8F1" stroke-opacity=".6" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="32" y="30" text-anchor="middle" font-family="Songti SC, SimSun, serif" font-size="24" font-weight="700" fill="#FBF8F1">钧</text>
+</svg>

@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lj-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>唯度工坊 · 四度窑变 · 澜钧·唯度设计</title>
+  <meta name="description" content="唯度工坊：入窑一色，出窑万彩。调色度、明度、圆度、疏密四度，实时试片并导出你的 CSS 窑谱。">
+  <meta name="theme-color" content="#F6F1E7">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/noto-serif-sc-subset.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/noto-sans-sc-subset.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/dist/lanjun.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/playground.css">
+  <script src="/dist/lanjun.js" defer></script>
+  <script src="/assets/js/site.js" defer></script>
+  <script src="/assets/js/playground.js" defer></script>
+</head>
+<body class="page-lab" data-page="lab">
+<a class="lj-skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header" data-site-header>
+  <div class="site-header__inner">
+    <a class="site-brand" href="/" aria-label="澜钧·唯度设计 首页">
+      <span class="site-brand__seal" aria-hidden="true">钧</span>
+      <span class="site-brand__text">
+        <span class="site-brand__name">澜钧<span class="site-brand__dot">·</span>唯度</span>
+        <span class="site-brand__sub">LANJUN WEIDU DESIGN</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a class="site-nav__link" href="/" data-nav="home">首页</a>
+      <a class="site-nav__link" href="/components.html" data-nav="docs">组件库</a>
+      <a class="site-nav__link" href="/patterns.html" data-nav="patterns">造物</a>
+      <a class="site-nav__link is-active" href="/playground.html" data-nav="lab" aria-current="page">工坊</a>
+    </nav>
+    <div class="site-actions">
+      <button class="site-icon-btn" type="button" data-theme-toggle aria-label="切换明暗主题" title="切换明暗主题">
+        <svg class="lj-icon site-theme-icon site-theme-icon--sun" aria-hidden="true"><use href="/assets/icons.svg#i-sun"></use></svg>
+        <svg class="lj-icon site-theme-icon site-theme-icon--moon" aria-hidden="true"><use href="/assets/icons.svg#i-moon"></use></svg>
+      </button>
+      <a class="site-cta" href="/components.html#install">获取样式 <svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-arrow-up-right"></use></svg></a>
+      <button class="site-menu-btn site-icon-btn" type="button" data-menu-toggle aria-label="打开菜单" aria-expanded="false">
+        <svg class="lj-icon site-menu-icon--open" aria-hidden="true"><use href="/assets/icons.svg#i-menu"></use></svg>
+        <svg class="lj-icon site-menu-icon--close" aria-hidden="true"><use href="/assets/icons.svg#i-x"></use></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="site-mobile-nav" data-mobile-nav>
+  <nav aria-label="移动端导航">
+    <a href="/">首页 <span>Home</span></a>
+    <a href="/components.html">组件库 <span>Components</span></a>
+    <a href="/patterns.html">造物 <span>In Practice</span></a>
+    <a href="/playground.html">工坊 <span>Playground</span></a>
+  </nav>
+  <p class="site-mobile-nav__motto">以澜为势，以钧为衡，唯度是从。</p>
+</div>
+
+<main id="main">
+<div class="lab-page" data-lab-page>
+  <!-- ============================================================ HERO -->
+  <section class="lab-hero" aria-labelledby="lab-title">
+    <div class="lab-hero__atmos" aria-hidden="true">
+      <span class="lab-hero__glow lab-hero__glow--a"></span>
+      <span class="lab-hero__glow lab-hero__glow--b"></span>
+      <span class="lab-hero__grid"></span>
+      <span class="lab-hero__grain"></span>
+    </div>
+    <div class="site-container lab-hero__inner">
+      <div class="lab-hero__copy">
+        <p class="lj-eyebrow">唯度工坊 · THE KILN / 四度窑变</p>
+        <h1 class="lab-hero__title" id="lab-title">入窑一色，<br><span class="lab-hero__title-em">出窑万彩</span>。</h1>
+        <p class="lab-hero__lead">一尺四度，是唯度留给每位造物者的窑口。色度如釉，明度如昼夜，圆度如器形，疏密如火候——四度入窑，所见即所得，出窑即成谱。</p>
+        <div class="lab-hero__facts" aria-label="四度读数范围">
+          <div class="lab-hero__fact"><span class="lab-hero__fact-num">05</span><span class="lab-hero__fact-label">釉色配方<small>GLAZE</small></span></div>
+          <div class="lab-hero__fact"><span class="lab-hero__fact-num">02</span><span class="lab-hero__fact-label">明度<small>LIGHT</small></span></div>
+          <div class="lab-hero__fact"><span class="lab-hero__fact-num">00–24°</span><span class="lab-hero__fact-label">圆度<small>RADIUS</small></span></div>
+          <div class="lab-hero__fact"><span class="lab-hero__fact-num">03</span><span class="lab-hero__fact-label">疏密<small>DENSITY</small></span></div>
+        </div>
+        <div class="lab-hero__actions">
+          <a class="lj-btn lj-btn--primary lab-hero__cta" href="#workbench">入窑调四度 <svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-arrow-down"></use></svg></a>
+          <a class="lab-hero__textlink" href="/patterns.html">看四度落进造物 <svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-arrow-right"></use></svg></a>
+        </div>
+      </div>
+      <div class="lab-hero__dialwrap">
+        <div class="lab-dial" data-lab-dial aria-hidden="true">
+          <div class="lab-dial__halo"></div>
+          <div class="lab-dial__glaze lab-dial__glaze--a"></div>
+          <div class="lab-dial__glaze lab-dial__glaze--b"></div>
+          <div class="lab-dial__ticks"></div>
+          <svg class="lab-dial__ring" viewBox="0 0 400 400" aria-hidden="true" focusable="false">
+            <defs>
+              <path id="lab-dial-textpath" d="M200,200 m-158,0 a158,158 0 1,1 316,0 a158,158 0 1,1 -316,0"></path>
+            </defs>
+            <circle cx="200" cy="200" r="188" fill="none" stroke="currentColor" stroke-opacity=".2" stroke-width="1"></circle>
+            <circle cx="200" cy="200" r="176" fill="none" stroke="currentColor" stroke-opacity=".12" stroke-width="1" stroke-dasharray="1 8"></circle>
+            <text class="lab-dial__text"><textPath href="#lab-dial-textpath" startOffset="0">入窑一色 · 出窑万彩 · 四度窑变 · 唯度是从 · 入窑一色 · 出窑万彩 · 四度窑变 · 唯度是从 ·</textPath></text>
+          </svg>
+          <div class="lab-dial__core">
+            <span class="lab-dial__seal">窑</span>
+            <span class="lab-dial__core-en">KILN DIAL</span>
+            <span class="lab-dial__no" data-lab-dial-no>No. 01</span>
+          </div>
+          <span class="lab-dial__mark lab-dial__mark--n">色</span>
+          <span class="lab-dial__mark lab-dial__mark--e">明</span>
+          <span class="lab-dial__mark lab-dial__mark--s">圆</span>
+          <span class="lab-dial__mark lab-dial__mark--w">疏</span>
+        </div>
+        <p class="lab-hero__dial-caption"><span class="lab-hero__dial-caption-cn" data-lab-dial-name>素绢·青岚</span><span class="lab-hero__dial-caption-sep" aria-hidden="true"></span><span>四度窑盘 · 窑火不息</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================= WORKBENCH -->
+  <section class="lab-work site-section" id="workbench" aria-labelledby="workbench-title">
+    <div class="site-container">
+      <div class="lab-work__head" data-reveal>
+        <div>
+          <p class="lj-eyebrow">WORKBENCH / 窑口</p>
+          <h2 class="lab-work__title" id="workbench-title">四度入窑，<span>一屏出窑</span>。</h2>
+        </div>
+        <p class="lab-work__note">拨动四度，右侧试片即刻出窑；每一次配比都会实时生成可复制的 CSS 变量。窑方可以自选，也可以交给窑火。</p>
+      </div>
+
+      <div class="lab-recipes" role="group" aria-label="预设窑方" data-reveal>
+        <button class="lab-recipe is-active" type="button" data-recipe="sujuan-qinglan" aria-pressed="true">
+          <span class="lab-recipe__chip lab-recipe__chip--qinglan" aria-hidden="true"></span>
+          <span class="lab-recipe__body"><span class="lab-recipe__name">素绢·青岚</span><span class="lab-recipe__meta">青岚 · 素绢 · 12° · 标准</span></span>
+          <span class="lab-recipe__no">01</span>
+        </button>
+        <button class="lab-recipe" type="button" data-recipe="xuanlan-juncopper" aria-pressed="false">
+          <span class="lab-recipe__chip lab-recipe__chip--juncopper" aria-hidden="true"></span>
+          <span class="lab-recipe__body"><span class="lab-recipe__name">玄澜·钧铜</span><span class="lab-recipe__meta">钧铜 · 玄澜 · 14° · 标准</span></span>
+          <span class="lab-recipe__no">02</span>
+        </button>
+        <button class="lab-recipe" type="button" data-recipe="cinnabar-suiChao" aria-pressed="false">
+          <span class="lab-recipe__chip lab-recipe__chip--cinnabar" aria-hidden="true"></span>
+          <span class="lab-recipe__body"><span class="lab-recipe__name">朱砂·岁朝</span><span class="lab-recipe__meta">朱砂 · 素绢 · 05° · 紧凑</span></span>
+          <span class="lab-recipe__no">03</span>
+        </button>
+        <button class="lab-recipe" type="button" data-recipe="plum-nightfeast" aria-pressed="false">
+          <span class="lab-recipe__chip lab-recipe__chip--plum" aria-hidden="true"></span>
+          <span class="lab-recipe__body"><span class="lab-recipe__name">窑紫·夜宴</span><span class="lab-recipe__meta">窑紫 · 玄澜 · 20° · 舒展</span></span>
+          <span class="lab-recipe__no">04</span>
+        </button>
+        <button class="lab-recipe" type="button" data-recipe="celadon-tingyu" aria-pressed="false">
+          <span class="lab-recipe__chip lab-recipe__chip--celadon" aria-hidden="true"></span>
+          <span class="lab-recipe__body"><span class="lab-recipe__name">天青·听雨</span><span class="lab-recipe__meta">天青 · 素绢 · 18° · 舒展</span></span>
+          <span class="lab-recipe__no">05</span>
+        </button>
+      </div>
+
+      <div class="lab-work__grid">
+        <!-- ===================== CONSOLE ===================== -->
+        <aside class="lab-console" aria-label="四度控制台" data-reveal>
+          <div class="lab-console__head">
+            <div><p class="lab-console__kicker">CONTROL DESK</p><p class="lab-console__title">窑口控制台</p></div>
+            <span class="lab-console__stamp"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-sliders"></use></svg> 四度</span>
+          </div>
+
+          <div class="lab-control" data-control="glaze">
+            <div class="lab-control__head">
+              <span class="lab-control__no">01</span>
+              <h3 class="lab-control__title">色度 <span>GLAZE</span></h3>
+              <span class="lab-control__val" data-glaze-label>青岚</span>
+            </div>
+            <p class="lab-control__hint">钧瓷釉色，一色一气质；选定即换一套语义主色与点缀。</p>
+            <div class="lab-swatches" role="radiogroup" aria-label="色度 · 釉色配方">
+              <button class="lab-swatch lab-swatch--qinglan is-active" type="button" role="radio" aria-checked="true" data-glaze="qinglan" aria-label="青岚 · Tide Jade">
+                <span class="lab-swatch__orb" aria-hidden="true"><span class="lab-swatch__check"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-check"></use></svg></span></span>
+                <span class="lab-swatch__name">青岚</span>
+              </button>
+              <button class="lab-swatch lab-swatch--juncopper" type="button" role="radio" aria-checked="false" data-glaze="juncopper" aria-label="钧铜 · Jun Copper">
+                <span class="lab-swatch__orb" aria-hidden="true"><span class="lab-swatch__check"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-check"></use></svg></span></span>
+                <span class="lab-swatch__name">钧铜</span>
+              </button>
+              <button class="lab-swatch lab-swatch--cinnabar" type="button" role="radio" aria-checked="false" data-glaze="cinnabar" aria-label="朱砂 · Cinnabar">
+                <span class="lab-swatch__orb" aria-hidden="true"><span class="lab-swatch__check"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-check"></use></svg></span></span>
+                <span class="lab-swatch__name">朱砂</span>
+              </button>
+              <button class="lab-swatch lab-swatch--plum" type="button" role="radio" aria-checked="false" data-glaze="plum" aria-label="窑紫 · Kiln Plum">
+                <span class="lab-swatch__orb" aria-hidden="true"><span class="lab-swatch__check"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-check"></use></svg></span></span>
+                <span class="lab-swatch__name">窑紫</span>
+              </button>
+              <button class="lab-swatch lab-swatch--celadon" type="button" role="radio" aria-checked="false" data-glaze="celadon" aria-label="天青 · Celadon">
+                <span class="lab-swatch__orb" aria-hidden="true"><span class="lab-swatch__check"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-check"></use></svg></span></span>
+                <span class="lab-swatch__name">天青</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="lab-control" data-control="theme">
+            <div class="lab-control__head">
+              <span class="lab-control__no">02</span>
+              <h3 class="lab-control__title">明度 <span>LIGHT</span></h3>
+              <span class="lab-control__val" data-theme-label>素绢</span>
+            </div>
+            <p class="lab-control__hint">素绢如纸，玄澜如夜；试片画布独立换明暗，不动整页。</p>
+            <div class="lab-seg lab-seg--2" role="radiogroup" aria-label="明度">
+              <button class="lab-seg__btn is-active" type="button" role="radio" aria-checked="true" data-theme="light">
+                <svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-sun"></use></svg><span>素绢<small>LIGHT</small></span>
+              </button>
+              <button class="lab-seg__btn" type="button" role="radio" aria-checked="false" data-theme="dark">
+                <svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-moon"></use></svg><span>玄澜<small>DARK</small></span>
+              </button>
+            </div>
+          </div>
+
+          <div class="lab-control" data-control="radius">
+            <div class="lab-control__head">
+              <span class="lab-control__no">03</span>
+              <h3 class="lab-control__title">圆度 <span>RADIUS</span></h3>
+              <span class="lab-control__val"><output data-radius-out for="lab-radius">12</output>°</span>
+            </div>
+            <p class="lab-control__hint">0 为方，24 为润。按钮与输入随 md，卡片随 lg，弹窗随 xl，按比例收放。</p>
+            <div class="lab-radius">
+              <input class="lj-range lab-radius__range" id="lab-radius" type="range" min="0" max="24" step="1" value="12" data-radius aria-label="圆度，0 到 24 度">
+              <div class="lab-radius__scale" aria-hidden="true"><span>0 · 方</span><span>6</span><span>12</span><span>18</span><span>24 · 润</span></div>
+            </div>
+          </div>
+
+          <div class="lab-control" data-control="density">
+            <div class="lab-control__head">
+              <span class="lab-control__no">04</span>
+              <h3 class="lab-control__title">疏密 <span>DENSITY</span></h3>
+              <span class="lab-control__val" data-density-label>标准</span>
+            </div>
+            <p class="lab-control__hint">同一套组件，呼吸不同：控件高度、卡片留白与表格行距随之收放。</p>
+            <div class="lab-seg lab-seg--3" role="radiogroup" aria-label="疏密">
+              <button class="lab-seg__btn" type="button" role="radio" aria-checked="false" data-density="compact"><span>紧凑<small>COMPACT</small></span></button>
+              <button class="lab-seg__btn is-active" type="button" role="radio" aria-checked="true" data-density="cozy"><span>标准<small>COZY</small></span></button>
+              <button class="lab-seg__btn" type="button" role="radio" aria-checked="false" data-density="spacious"><span>舒展<small>SPACIOUS</small></span></button>
+            </div>
+          </div>
+
+          <div class="lab-console__actions">
+            <button class="lj-btn lj-btn--primary lab-fire" type="button" data-fire>
+              <svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-flame"></use></svg>
+              <span data-fire-label>窑变</span>
+              <span class="lab-fire__sub">RANDOM</span>
+            </button>
+            <button class="lj-btn lj-btn--outline lab-reset" type="button" data-reset>
+              <svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-refresh"></use></svg> 重置
+            </button>
+          </div>
+          <p class="lab-console__status" aria-live="polite"><span class="lab-console__status-dot" aria-hidden="true"></span><span data-lab-status>当前：素绢·青岚 · 第 01 号窑方</span></p>
+        </aside>
+
+        <!-- ===================== PREVIEW STAGE ===================== -->
+        <div class="lab-stage" aria-label="实时试片预览" data-reveal data-reveal-delay="90">
+          <div class="lab-stage__bar">
+            <div class="lab-stage__bar-left">
+              <span class="lab-stage__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="lab-stage__file">试片预览 / SPECIMEN PREVIEW</span>
+            </div>
+            <span class="lab-stage__live"><span class="lab-stage__live-dot" aria-hidden="true"></span>实时生效</span>
+          </div>
+          <div class="lab-stage__head">
+            <div class="lab-stage__id">
+              <span class="lab-stage__no" data-stage-no>No. 01</span>
+              <div>
+                <p class="lab-stage__eyebrow" data-stage-eyebrow>素绢 · 青岚</p>
+                <h3 class="lab-stage__name" data-stage-name>素绢·青岚</h3>
+              </div>
+            </div>
+            <div class="lab-degrees" aria-label="当前四度读数">
+              <span class="lab-degree"><i>色</i><b data-degree-glaze>青岚</b></span>
+              <span class="lab-degree"><i>明</i><b data-degree-theme>素绢</b></span>
+              <span class="lab-degree"><i>圆</i><b><span data-degree-radius>12</span>°</b></span>
+              <span class="lab-degree"><i>疏</i><b data-degree-density>标准</b></span>
+            </div>
+          </div>
+
+          <div class="lab-stage__body">
+            <div class="lab-preview" data-lab-preview data-lj-theme="light" data-lj-density="cozy">
+              <div class="lab-preview__atmos" aria-hidden="true"><span class="lab-preview__glow lab-preview__glow--a"></span><span class="lab-preview__glow lab-preview__glow--b"></span><span class="lab-preview__grid"></span></div>
+              <div class="lab-preview__app">
+                <div class="lab-app__top">
+                  <div class="lab-app__brand">
+                    <span class="lj-seal lj-seal--sm" aria-hidden="true">钧</span>
+                    <div><p class="lab-app__name">唯度窑记</p><p class="lab-app__sub">KILN NOTES · 第 07 窑</p></div>
+                  </div>
+                  <div class="lab-app__top-right">
+                    <span class="lj-badge lj-badge--success lj-badge--dot">窑温稳定</span>
+                    <span class="lj-avatar lj-avatar--sm lab-app__avatar" title="值班窑工 · 知澜">澜<span class="lj-avatar__status is-online"></span></span>
+                  </div>
+                </div>
+
+                <div class="lj-tabs lab-app__tabs" data-lj-tabs>
+                  <div class="lj-tabs__list" role="tablist" aria-label="试片视图">
+                    <button class="lj-tabs__tab is-active" type="button" role="tab" data-lj-tab="spec" aria-selected="true">试片</button>
+                    <button class="lj-tabs__tab" type="button" role="tab" data-lj-tab="log" aria-selected="false" tabindex="-1">烧制记录</button>
+                    <button class="lj-tabs__tab" type="button" role="tab" data-lj-tab="glaze" aria-selected="false" tabindex="-1">釉方</button>
+                  </div>
+
+                  <!-- PANEL: 试片 -->
+                  <div class="lj-tabs__panel is-active" role="tabpanel" data-lj-panel="spec">
+                    <div class="lj-card lab-spec-card">
+                    <div class="lab-spec">
+                      <div class="lab-spec__main">
+                        <p class="lj-eyebrow">本窑试片 · SPECIMEN 07</p>
+                        <h4 class="lab-spec__title" data-spec-title>青岚·初火</h4>
+                        <p class="lab-spec__desc" data-spec-desc>以青岚为釉，还原焰 1280°C 烧成；釉面如雨后远山，边沿泛出一线钧铜。</p>
+                        <div class="lab-spec__tags">
+                          <span class="lj-tag lj-tag--primary">钧瓷</span>
+                          <span class="lj-tag lj-tag--outline">1280°C</span>
+                          <span class="lj-tag lj-tag--outline">还原焰</span>
+                          <span class="lj-tag lj-tag--outline">第 07 窑</span>
+                        </div>
+                        <div class="lab-spec__buttons">
+                          <button class="lj-btn lj-btn--primary" type="button" data-lab-demo="kiln"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-flame"></use></svg> 开窑</button>
+                          <button class="lj-btn lj-btn--outline" type="button" data-lab-demo="save"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-book"></use></svg> 存为配方</button>
+                          <button class="lj-btn lj-btn--ghost" type="button" data-lab-demo="share"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-share"></use></svg> 分享试片</button>
+                        </div>
+                      </div>
+                      <div class="lab-spec__visual" aria-hidden="true">
+                        <div class="lab-specimen">
+                          <span class="lab-specimen__ring"></span>
+                          <span class="lab-specimen__disc"></span>
+                          <span class="lab-specimen__crackle"></span>
+                          <span class="lab-specimen__seal">试</span>
+                          <span class="lab-specimen__tag">试片 · 07</span>
+                        </div>
+                        <span class="lab-spec__visual-note">釉色随四度而变</span>
+                      </div>
+                    </div>
+                    </div>
+                    <div class="lab-spec__form">
+                      <div class="lj-field lab-spec__field">
+                        <label class="lj-label" for="lab-spec-name">为这窑起个名字 <span class="lj-label__optional">选填</span></label>
+                        <input class="lj-input" id="lab-spec-name" type="text" value="青岚·初火" placeholder="如：雨过天青" autocomplete="off" data-spec-name>
+                        <p class="lj-hint">名字只留在这张试片上，不写入窑谱。</p>
+                      </div>
+                      <div class="lab-spec__toggles">
+                        <label class="lj-switch"><input class="lj-switch__input" type="checkbox" checked><span class="lj-switch__track"></span><span class="lj-switch__label">记录窑温曲线</span></label>
+                        <label class="lj-check"><input class="lj-check__input" type="checkbox" checked><span class="lj-check__control"></span><span class="lj-check__label">同步至窑变档案</span></label>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- PANEL: 烧制记录 -->
+                  <div class="lj-tabs__panel" role="tabpanel" data-lj-panel="log" hidden>
+                    <div class="lab-log">
+                      <div class="lj-alert lj-alert--info lab-log__alert" role="status">
+                        <span class="lj-alert__icon" aria-hidden="true"><svg class="lj-icon"><use href="/assets/icons.svg#i-info"></use></svg></span>
+                        <div class="lj-alert__content">
+                          <p class="lj-alert__title">第 07 窑已停火，正在自然冷却</p>
+                          <p class="lj-alert__text">预计 06:30 可开窑取片；冷却阶段请勿开窑门，以免釉面惊裂。</p>
+                        </div>
+                        <button class="lj-alert__close" type="button" data-lj-dismiss aria-label="关闭提示"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-x"></use></svg></button>
+                      </div>
+                      <div class="lab-log__progress">
+                        <div class="lab-log__progress-head"><span class="lab-log__progress-title">烧制进度 <span>FIRING PROGRESS</span></span><span class="lab-log__progress-val"><b>78%</b> · 冷却阶段</span></div>
+                        <div class="lj-progress" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100" aria-label="烧制进度"><div class="lj-progress__bar" style="width: 78%"></div></div>
+                        <div class="lab-log__progress-meta"><span>入窑 18:00</span><span>停火 22:40</span><span>开窑 06:30</span></div>
+                      </div>
+                      <div class="lj-table-wrap lab-log__table">
+                        <table class="lj-table lj-table--compact">
+                          <thead><tr><th scope="col">阶段</th><th scope="col">窑温</th><th scope="col">时长</th><th scope="col" class="lj-num">状态</th></tr></thead>
+                          <tbody>
+                            <tr><td>升温</td><td class="lj-num">1260°C</td><td>2h 10m</td><td class="lj-num"><span class="lj-badge lj-badge--success lj-badge--dot">完成</span></td></tr>
+                            <tr><td>还原</td><td class="lj-num">1280°C</td><td>1h 40m</td><td class="lj-num"><span class="lj-badge lj-badge--success lj-badge--dot">完成</span></td></tr>
+                            <tr><td>冷却</td><td class="lj-num">—</td><td>7h 50m</td><td class="lj-num"><span class="lj-badge lj-badge--warning lj-badge--dot">进行中</span></td></tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- PANEL: 釉方 -->
+                  <div class="lj-tabs__panel" role="tabpanel" data-lj-panel="glaze" hidden>
+                    <div class="lab-formula">
+                      <blockquote class="lj-quote lab-formula__quote">
+                        <p>入窑一色，出窑万彩。釉方从不许诺一模一样的结局，只约定一种气质。</p>
+                        <cite class="lj-quote__cite">《钧瓷窑变录》· 唯度工坊题记</cite>
+                      </blockquote>
+                      <dl class="lab-formula__list">
+                        <div><dt>釉料</dt><dd><span data-formula-glaze>青岚</span> · 长石 · 石英 · 草木灰</dd></div>
+                        <div><dt>发色</dt><dd data-formula-tone>铜红与铁青在还原焰中自然分相</dd></div>
+                        <div><dt>烧成</dt><dd>1280°C · 还原焰 · 14 小时</dd></div>
+                        <div><dt>釉面</dt><dd data-formula-surface>温润如玉，开片细密，边沿泛铜</dd></div>
+                      </dl>
+                      <div class="lab-formula__foot">
+                        <div class="lab-formula__tags"><span class="lj-badge lj-badge--accent">釉方 · <span data-formula-badge>青岚</span></span><span class="lj-tag lj-tag--outline">一器一窑</span><span class="lj-tag lj-tag--outline">窑变无双</span></div>
+                        <span class="lj-seal lj-seal--sm" aria-hidden="true">钧</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="lab-app__foot">
+                  <span>唯度窑记 · 试片档案</span>
+                  <span class="lab-app__foot-mid" aria-hidden="true"></span>
+                  <span>一尺四度 · 4px</span>
+                  <span class="lj-seal lj-seal--sm lab-app__foot-seal" aria-hidden="true">钧</span>
+                </div>
+              </div>
+            </div>
+            <p class="lab-stage__note"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-info"></use></svg> 试片为独立主题与独立变量：只影响这一方预览，不会改动整页外壳的明暗与主色。</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===================== 窑谱导出 ===================== -->
+      <div class="lab-export" data-reveal>
+        <div class="lab-export__intro">
+          <div class="lab-export__intro-top">
+            <p class="lab-export__title">窑谱导出 <span>RECIPE.CSS</span></p>
+            <span class="lab-export__badge"><svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-check-circle"></use></svg> 即改即出</span>
+          </div>
+          <p class="lab-export__hint">四度已写入变量：圆度进 <code>:root</code>，釉色进对应明度，疏密进 <code>data-lj-density</code>。复制整段，粘贴进你的样式即可入窑。</p>
+          <dl class="lab-export__meta">
+            <div><dt>当前窑方</dt><dd data-export-name>素绢·青岚</dd></div>
+            <div><dt>四度读数</dt><dd data-export-meta>青岚 · 素绢 · 12° · 标准</dd></div>
+          </dl>
+          <div class="lab-export__actions">
+            <button class="lab-export__copy" type="button" data-copy-recipe aria-label="复制当前窑谱 CSS">
+              <svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-copy"></use></svg>
+              <span data-copy-label>复制窑谱</span>
+            </button>
+            <button class="lj-btn lj-btn--ghost lj-btn--sm lab-export__fire" type="button" data-fire-alt>
+              <svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-flame"></use></svg> 交给窑火
+            </button>
+          </div>
+        </div>
+        <div class="lab-export__code">
+          <pre class="lab-code" tabindex="0" aria-label="当前配方 CSS 变量"><code data-recipe-code></code></pre>
+          <p class="lab-export__foot"><span>CSS 变量 · 零依赖 · 可直接粘贴</span><span>已随四度实时更新</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= CREED -->
+  <section class="lab-creed site-section" aria-labelledby="creed-title">
+    <div class="site-container">
+      <div class="lab-creed__head" data-reveal>
+        <div>
+          <p class="lj-eyebrow">ONE RULER, FOUR DIMENSIONS / 一尺四度</p>
+          <h2 class="lab-creed__title" id="creed-title">四度不是四个开关，<br><span>是同一把尺的四个方向。</span></h2>
+        </div>
+        <p class="lab-creed__lead">一尺为 4px，四度由此生长。色度管气质，明度管昼夜，圆度管方润，疏密管呼吸；四者同源，所以任意配比都自洽。</p>
+      </div>
+      <div class="lab-creed__grid">
+        <article class="lab-creed__card" data-reveal>
+          <div class="lab-creed__top"><span class="lab-creed__no">01</span><span class="lab-creed__glyph lab-creed__glyph--glaze" aria-hidden="true"></span></div>
+          <h3 class="lab-creed__name">色度 <span>GLAZE</span></h3>
+          <p class="lab-creed__en">Tide Jade · Jun Copper · Cinnabar · Kiln Plum · Celadon</p>
+          <p class="lab-creed__text">取自钧瓷与海色。青岚沉静，钧铜温厚，朱砂点睛，窑紫幽微，天青疏朗；换一色，主色、柔色、点缀与试片光晕一同换过，对比度始终成立。</p>
+          <div class="lab-creed__swatches" aria-hidden="true"><i class="lab-creed__sw lab-creed__sw--qinglan"></i><i class="lab-creed__sw lab-creed__sw--juncopper"></i><i class="lab-creed__sw lab-creed__sw--cinnabar"></i><i class="lab-creed__sw lab-creed__sw--plum"></i><i class="lab-creed__sw lab-creed__sw--celadon"></i></div>
+        </article>
+        <article class="lab-creed__card" data-reveal data-reveal-delay="80">
+          <div class="lab-creed__top"><span class="lab-creed__no">02</span><span class="lab-creed__glyph lab-creed__glyph--light" aria-hidden="true"><i></i><i></i></span></div>
+          <h3 class="lab-creed__name">明度 <span>LIGHT</span></h3>
+          <p class="lab-creed__en">素绢 Paper · 玄澜 Ink</p>
+          <p class="lab-creed__text">素绢带暖，玄澜偏墨青；不是简单反色，而是两套各自校过对比的语义色。深色承托潮汐光晕与金线，浅色留住纸感与朱印。</p>
+          <div class="lab-creed__note"><span class="lab-creed__note-dot"></span>试片独立换明暗，整页由右上角主题切换掌控。</div>
+        </article>
+        <article class="lab-creed__card" data-reveal data-reveal-delay="160">
+          <div class="lab-creed__top"><span class="lab-creed__no">03</span><span class="lab-creed__glyph lab-creed__glyph--radius" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
+          <h3 class="lab-creed__name">圆度 <span>RADIUS</span></h3>
+          <p class="lab-creed__en">0 Square · 12 Balanced · 24 Soft</p>
+          <p class="lab-creed__text">从直角到圆润，一把 0–24° 的尺。控件用 md，卡片用 lg，弹窗用 xl；圆度归零时，所有圆角一同收成直角，方得干净。</p>
+          <div class="lab-creed__note"><span class="lab-creed__note-dot"></span>圆度 0 时，连胶囊与印章也一并收方。</div>
+        </article>
+        <article class="lab-creed__card" data-reveal data-reveal-delay="240">
+          <div class="lab-creed__top"><span class="lab-creed__no">04</span><span class="lab-creed__glyph lab-creed__glyph--density" aria-hidden="true"><i></i><i></i><i></i></span></div>
+          <h3 class="lab-creed__name">疏密 <span>DENSITY</span></h3>
+          <p class="lab-creed__en">Compact · Cozy · Spacious</p>
+          <p class="lab-creed__text">紧凑、标准、舒展三档，收放控件高度、内边距、卡片留白与表格行距。信息密度变了，秩序与节奏不变。</p>
+          <div class="lab-creed__note"><span class="lab-creed__note-dot"></span>三档差值皆出自 4px：28 / 36 / 44…</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================== NEXT -->
+  <section class="lab-next" aria-labelledby="lab-next-title">
+    <div class="site-container">
+      <div class="lab-next__card" data-lj-theme="dark" data-reveal>
+        <div class="lab-next__glow" aria-hidden="true"></div>
+        <div class="lab-next__copy">
+          <p class="lj-eyebrow">窑火已试 · NEXT</p>
+          <h2 class="lab-next__title" id="lab-next-title">把这一窑配方，<br>带进真实的造物。</h2>
+          <p class="lab-next__text">去「唯度造物」看四度落进潮汐观测台、窑器选物与品牌提案；或回到组件库，把每一件组件拆开来看。</p>
+        </div>
+        <div class="lab-next__actions">
+          <a class="lj-btn lj-btn--primary lj-btn--lg" href="/patterns.html">前往唯度造物 <svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-arrow-right"></use></svg></a>
+          <a class="lj-btn lj-btn--outline lj-btn--lg" href="/components.html">浏览组件库 <svg class="lj-icon" aria-hidden="true"><use href="/assets/icons.svg#i-arrow-up-right"></use></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <div class="site-footer__brand">
+      <a class="site-brand site-brand--footer" href="/" aria-label="澜钧·唯度设计 首页">
+        <span class="site-brand__seal" aria-hidden="true">钧</span>
+        <span class="site-brand__text">
+          <span class="site-brand__name">澜钧<span class="site-brand__dot">·</span>唯度</span>
+          <span class="site-brand__sub">LANJUN WEIDU DESIGN</span>
+        </span>
+      </a>
+      <p class="site-footer__motto">以澜为势，以钧为衡，唯度是从。</p>
+      <p class="site-footer__en">Fluid in motion. Weight in balance.<br>One measure for every dimension.</p>
+    </div>
+    <div class="site-footer__cols">
+      <div class="site-footer__col">
+        <p class="site-footer__heading">探索 / EXPLORE</p>
+        <a href="/">首页</a>
+        <a href="/components.html">组件库</a>
+        <a href="/patterns.html">造物</a>
+        <a href="/playground.html">唯度工坊</a>
+      </div>
+      <div class="site-footer__col">
+        <p class="site-footer__heading">开始 / START</p>
+        <a href="/components.html#install">快速开始</a>
+        <a href="/components.html#buttons">按钮</a>
+        <a href="/components.html#forms">表单</a>
+        <a href="/components.html#overlays">浮层</a>
+      </div>
+      <div class="site-footer__col">
+        <p class="site-footer__heading">一尺四度 / MEASURE</p>
+        <span class="site-footer__static">一尺 · 4px</span>
+        <span class="site-footer__static">色度 · 青岚</span>
+        <span class="site-footer__static">明度 · 素绢 / 玄澜</span>
+        <span class="site-footer__static">圆度 · 0–24px</span>
+      </div>
+    </div>
+  </div>
+  <div class="site-footer__base">
+    <span>© <span data-year>2026</span> 澜钧·唯度设计 · LANJUN WEIDU DESIGN</span>
+    <span class="site-footer__meta">潮汐版 TIDAL 1.0 · CSS 组件库 · 零依赖</span>
+  </div>
+</footer>
+</body>
+</html>

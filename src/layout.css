@@ -1,0 +1,131 @@
+/* ==========================================================================
+   澜钧·唯度设计 — Layout / Grid
+   12 栏 · 间距 1 度 = 4px · 断点 sm 640 / md 768 / lg 1024 / xl 1280
+   ========================================================================== */
+
+.lj-container {
+  width: 100%;
+  max-width: var(--lj-container);
+  margin-inline: auto;
+  padding-inline: clamp(20px, 4vw, 48px);
+}
+.lj-container--narrow { max-width: var(--lj-container-narrow); }
+.lj-container--wide { max-width: 1440px; }
+.lj-container--flush { padding-inline: 0; }
+
+.lj-row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-inline: calc(var(--lj-gutter) / -2);
+  row-gap: var(--lj-gutter);
+}
+.lj-row > [class*="lj-col"] {
+  box-sizing: border-box;
+  padding-inline: calc(var(--lj-gutter) / 2);
+  min-width: 0;
+}
+.lj-row--tight { row-gap: var(--lj-space-4); }
+.lj-row--center { align-items: center; }
+.lj-row--stretch { align-items: stretch; }
+.lj-row--between { justify-content: space-between; }
+
+.lj-col { flex: 1 0 0%; min-width: 0; padding-inline: calc(var(--lj-gutter) / 2); }
+.lj-col-1, .lj-col-2, .lj-col-3, .lj-col-4, .lj-col-5, .lj-col-6,
+.lj-col-7, .lj-col-8, .lj-col-9, .lj-col-10, .lj-col-11, .lj-col-12 { padding-inline: calc(var(--lj-gutter) / 2); min-width: 0; }
+
+.lj-col-1 { flex: 0 0 auto; width: 8.3333%; }
+.lj-col-2 { flex: 0 0 auto; width: 16.6667%; }
+.lj-col-3 { flex: 0 0 auto; width: 25%; }
+.lj-col-4 { flex: 0 0 auto; width: 33.3333%; }
+.lj-col-5 { flex: 0 0 auto; width: 41.6667%; }
+.lj-col-6 { flex: 0 0 auto; width: 50%; }
+.lj-col-7 { flex: 0 0 auto; width: 58.3333%; }
+.lj-col-8 { flex: 0 0 auto; width: 66.6667%; }
+.lj-col-9 { flex: 0 0 auto; width: 75%; }
+.lj-col-10 { flex: 0 0 auto; width: 83.3333%; }
+.lj-col-11 { flex: 0 0 auto; width: 91.6667%; }
+.lj-col-12 { flex: 0 0 auto; width: 100%; }
+.lj-col-auto { flex: 0 0 auto; width: auto; }
+@media (min-width: 640px) {
+  .lj-col-sm-1 { flex: 0 0 auto; width: 8.3333%; }
+  .lj-col-sm-2 { flex: 0 0 auto; width: 16.6667%; }
+  .lj-col-sm-3 { flex: 0 0 auto; width: 25%; }
+  .lj-col-sm-4 { flex: 0 0 auto; width: 33.3333%; }
+  .lj-col-sm-5 { flex: 0 0 auto; width: 41.6667%; }
+  .lj-col-sm-6 { flex: 0 0 auto; width: 50%; }
+  .lj-col-sm-7 { flex: 0 0 auto; width: 58.3333%; }
+  .lj-col-sm-8 { flex: 0 0 auto; width: 66.6667%; }
+  .lj-col-sm-9 { flex: 0 0 auto; width: 75%; }
+  .lj-col-sm-10 { flex: 0 0 auto; width: 83.3333%; }
+  .lj-col-sm-11 { flex: 0 0 auto; width: 91.6667%; }
+  .lj-col-sm-12 { flex: 0 0 auto; width: 100%; }
+  .lj-col-sm-auto { flex: 0 0 auto; width: auto; }
+}
+@media (min-width: 768px) {
+  .lj-col-md-1 { flex: 0 0 auto; width: 8.3333%; }
+  .lj-col-md-2 { flex: 0 0 auto; width: 16.6667%; }
+  .lj-col-md-3 { flex: 0 0 auto; width: 25%; }
+  .lj-col-md-4 { flex: 0 0 auto; width: 33.3333%; }
+  .lj-col-md-5 { flex: 0 0 auto; width: 41.6667%; }
+  .lj-col-md-6 { flex: 0 0 auto; width: 50%; }
+  .lj-col-md-7 { flex: 0 0 auto; width: 58.3333%; }
+  .lj-col-md-8 { flex: 0 0 auto; width: 66.6667%; }
+  .lj-col-md-9 { flex: 0 0 auto; width: 75%; }
+  .lj-col-md-10 { flex: 0 0 auto; width: 83.3333%; }
+  .lj-col-md-11 { flex: 0 0 auto; width: 91.6667%; }
+  .lj-col-md-12 { flex: 0 0 auto; width: 100%; }
+  .lj-col-md-auto { flex: 0 0 auto; width: auto; }
+}
+@media (min-width: 1024px) {
+  .lj-col-lg-1 { flex: 0 0 auto; width: 8.3333%; }
+  .lj-col-lg-2 { flex: 0 0 auto; width: 16.6667%; }
+  .lj-col-lg-3 { flex: 0 0 auto; width: 25%; }
+  .lj-col-lg-4 { flex: 0 0 auto; width: 33.3333%; }
+  .lj-col-lg-5 { flex: 0 0 auto; width: 41.6667%; }
+  .lj-col-lg-6 { flex: 0 0 auto; width: 50%; }
+  .lj-col-lg-7 { flex: 0 0 auto; width: 58.3333%; }
+  .lj-col-lg-8 { flex: 0 0 auto; width: 66.6667%; }
+  .lj-col-lg-9 { flex: 0 0 auto; width: 75%; }
+  .lj-col-lg-10 { flex: 0 0 auto; width: 83.3333%; }
+  .lj-col-lg-11 { flex: 0 0 auto; width: 91.6667%; }
+  .lj-col-lg-12 { flex: 0 0 auto; width: 100%; }
+  .lj-col-lg-auto { flex: 0 0 auto; width: auto; }
+}
+@media (min-width: 1280px) {
+  .lj-col-xl-1 { flex: 0 0 auto; width: 8.3333%; }
+  .lj-col-xl-2 { flex: 0 0 auto; width: 16.6667%; }
+  .lj-col-xl-3 { flex: 0 0 auto; width: 25%; }
+  .lj-col-xl-4 { flex: 0 0 auto; width: 33.3333%; }
+  .lj-col-xl-5 { flex: 0 0 auto; width: 41.6667%; }
+  .lj-col-xl-6 { flex: 0 0 auto; width: 50%; }
+  .lj-col-xl-7 { flex: 0 0 auto; width: 58.3333%; }
+  .lj-col-xl-8 { flex: 0 0 auto; width: 66.6667%; }
+  .lj-col-xl-9 { flex: 0 0 auto; width: 75%; }
+  .lj-col-xl-10 { flex: 0 0 auto; width: 83.3333%; }
+  .lj-col-xl-11 { flex: 0 0 auto; width: 91.6667%; }
+  .lj-col-xl-12 { flex: 0 0 auto; width: 100%; }
+  .lj-col-xl-auto { flex: 0 0 auto; width: auto; }
+}
+
+/* 常用布局原语 */
+.lj-stack { display: flex; flex-direction: column; gap: var(--lj-space-4); }
+.lj-stack--sm { gap: var(--lj-space-2); }
+.lj-stack--lg { gap: var(--lj-space-8); }
+.lj-cluster { display: flex; flex-wrap: wrap; align-items: center; gap: var(--lj-space-3); }
+.lj-cluster--between { justify-content: space-between; }
+.lj-split { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--lj-space-4); }
+.lj-grid { display: grid; gap: var(--lj-space-6); }
+.lj-grid--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.lj-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.lj-grid--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 1023px) {
+  .lj-grid--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 767px) {
+  .lj-grid--2, .lj-grid--3, .lj-grid--4 { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* 可见性辅助 */
+.lj-hide { display: none !important; }
+@media (max-width: 767px) { .lj-hide-mobile { display: none !important; } }
+@media (min-width: 768px) { .lj-show-mobile { display: none !important; } }

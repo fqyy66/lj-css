@@ -1,0 +1,46 @@
+# ---- Local QA / tooling caches (never part of the library) ----
+.qa/
+.cache/
+node_modules/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+
+# ---- Logs, process state, temporary files ----
+*.log
+*.pid
+*.tmp
+*.swp
+
+# ---- Secrets & local environment (never commit) ----
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.crt
+*.der
+*.jks
+*.ppk
+*.secret
+*.local
+id_rsa*
+id_ed25519*
+id_ecdsa*
+.ssh/
+.netrc
+.npmrc
+.aws/
+.kube/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
